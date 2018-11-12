@@ -9,6 +9,7 @@
 #### Contribution
 * How to Contribute
 * Code Organization
+* Feedback Channels
 * Coding Guidelines
 
 #### Documentation
