@@ -13,7 +13,6 @@
 * Coding Guidelines
 
 #### Documentation
-* Fluid
 * Setup
 * User Interface
 * Settings
