@@ -13,8 +13,8 @@
 * [Coding Guidelines](https://github.com/CSUF-ACM/fluid/wiki/Coding-Guidelines)
 
 #### Documentation
-* [Setup](https://github.com/CSUF-ACM/fluid/wiki/Setup)
-* [User Interface](https://github.com/CSUF-ACM/fluid/wiki/User-Interface)
-* [Profile](https://github.com/CSUF-ACM/fluid/wiki/Profile)
-* [Settings](https://github.com/CSUF-ACM/fluid/wiki/Settings)
-* [Why Fluid?](https://github.com/CSUF-ACM/fluid/wiki/Why-Fluid%3F)
+* [Setup]()
+* [User Interface]()
+* [Profile]()
+* [Settings]()
+* [Why Fluid?]()
