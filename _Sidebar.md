@@ -11,10 +11,3 @@
 * [Code Organization](https://github.com/CSUF-ACM/fluid/wiki/Code-Organization)
 * [Feedback Channels](https://github.com/CSUF-ACM/fluid/wiki/Feedback-Channels)
 * [Coding Guidelines](https://github.com/CSUF-ACM/fluid/wiki/Coding-Guidelines)
-
-#### Documentation
-* [Setup]()
-* [User Interface]()
-* [Profile]()
-* [Settings]()
-* [Why Fluid?]()
