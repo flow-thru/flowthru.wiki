@@ -6,6 +6,9 @@ We will work in monthly iterations on the items on the roadmap. Iterations are r
 
 At the end of each iteration, we want to have a version of Code that can be used by the Code community. The work planned during an iteration is captured in the iteration plan (see [Iteration Plans](https://github.com/CSUF-ACM/flow/wiki/Iteration-Plans)). Plans consist of prioritized enhancements (features) and bugs to fix.
 
-
+Enhancements are considered done if:
+- The Flutter project is able to run locally with the enhancement
+- Test(s) have been implemented for the enhancement
+- Travis CI is able to build the project
 
 
