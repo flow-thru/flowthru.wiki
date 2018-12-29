@@ -11,4 +11,17 @@ Enhancements are considered done if:
 - Test(s) have been implemented for the enhancement
 - Travis CI is able to build the project
 
+## Inside an Iteration
+Work is done in weekly segments:
 
+- **Week 1**
+    - Reduce debt introduced in the previous iteration
+    - Address critical issues uncovered in the previous iteration
+    - Plan the next iteration
+- **Week 2**
+    - Work according to the plan
+- **Week 3+**
+    - Work according to the plan
+- **Final Week**
+    - Test new features according to a test plan 
+    - Update documentation
