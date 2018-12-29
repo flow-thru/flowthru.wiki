@@ -25,3 +25,4 @@ Work is done in weekly segments:
 - **Final Week**
     - Test new features according to a test plan 
     - Update documentation
+    - Merge iteration branch to master
