@@ -9,7 +9,7 @@ At the end of each iteration, we want to have a version of Code that can be used
 Enhancements are considered done if:
 - The Flutter project is able to run locally with the enhancement
 - Test(s) have been implemented for the enhancement
-- The server build passes
+- The [server build](https://travis-ci.com/CSUF-ACM/flow) passes
 
 ## Inside an Iteration
 Work is done in weekly segments:
