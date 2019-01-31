@@ -10,6 +10,7 @@ Enhancements are considered done if:
 - The Flutter project is able to run locally with the enhancement
 - The test(s) have been implemented for the enhancement
 - The [server build](https://travis-ci.com/CSUF-ACM/flow) passes
+- Documentation (if needed) has been implemented/updated for the enhancement
 
 ## Inside a Milestone
 Work is done in weekly segments:
