@@ -1,7 +1,7 @@
 #### Project Management
 * [Development Process](https://github.com/CSUF-ACM/fluid/wiki/Development-Process)
 * [Roadmap](https://github.com/CSUF-ACM/fluid/wiki/Roadmap)
-* [Iteration Plans](https://github.com/CSUF-ACM/fluid/wiki/Iteration-Plans)
+* [Milestone Plans](https://github.com/CSUF-ACM/fluid/wiki/Iteration-Plans)
 * [Issue Tracking](https://github.com/CSUF-ACM/fluid/wiki/Issue-Tracking)
 * [Release Process](https://github.com/CSUF-ACM/fluid/wiki/Release-Process)
 * [More Projects](https://github.com/CSUF-ACM/fluid/wiki/More-Projects)
