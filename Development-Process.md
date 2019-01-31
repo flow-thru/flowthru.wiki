@@ -1,28 +1,27 @@
 ## Roadmap
 This project has a 5-month high level [Roadmap](https://github.com/CSUF-ACM/flow/wiki/Roadmap) which defines high level themes and features to be addressed in this timeframe.
 
-## Iterations
-We will work in monthly iterations on the items on the roadmap. We will begin a milestone on a Monday and end on a Friday, meaning that each milestone can have a different duration, depending on how the weeks align.
+## Milestones
+We will work in monthly iterations on the items on the roadmap. We will begin a [milestone](https://github.com/CSUF-ACM/flow/milestones) on a Monday and end on a Friday, meaning that each milestone can have a different duration, depending on how the weeks align.
 
-At the end of each iteration, we want to have a version of Code that can be used by the Code community. The work planned during an iteration is captured in the iteration plan (see [Iteration Plans](https://github.com/CSUF-ACM/flow/wiki/Iteration-Plans)). Plans consist of prioritized enhancements (features) and bugs to fix.
+At the end of each milestone, we want to have a version of Code that can be used by the Code community. The work planned during a milestone is captured in the milestone plan (see [Milestone Plans](https://github.com/CSUF-ACM/flow/wiki/Milestone-Plans)). Plans consist of prioritized enhancements (features) and bugs to fix.
 
 Enhancements are considered done if:
 - The Flutter project is able to run locally with the enhancement
 - The test(s) have been implemented for the enhancement
 - The [server build](https://travis-ci.com/CSUF-ACM/flow) passes
 
-## Inside an Iteration
+## Inside a Milestone
 Work is done in weekly segments:
 
 - **Week 1**
-    - Reduce debt introduced in the previous iteration
-    - Address critical issues uncovered in the previous iteration
-    - Plan the next iteration
-- **Week 2**
-    - Work according to the plan
-- **Week 3+**
+    - Create Milestone branch
+    - Reduce debt introduced in the previous milestone
+    - Address critical issues uncovered in the previous milestone
+    - Plan the milestone
+- **Week 2, 3, ...**
     - Work according to the plan
 - **Final Week**
     - Test new features according to a test plan 
     - Update documentation
-    - Merge iteration branch to master
+    - Merge Milestone branch to master
