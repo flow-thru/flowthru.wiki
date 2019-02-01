@@ -1,5 +1,5 @@
 ## Roadmap
-This project has a 5-month high level [Roadmap](https://github.com/CSUF-ACM/flow/wiki/Roadmap) which defines high level themes and features to be addressed in this timeframe.
+This project has a semester-long high level [Roadmap](https://github.com/CSUF-ACM/flow/wiki/Roadmap) which defines high level themes and features to be addressed in this timeframe.
 
 ## Milestones
 We will work in monthly iterations on the items on the roadmap. We will begin a [milestone](https://github.com/CSUF-ACM/flow/milestones) on a Monday and end on a Friday, meaning that each milestone can have a different duration, depending on how the weeks align.
