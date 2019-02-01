@@ -20,7 +20,7 @@ Work is done in weekly segments:
     - Reduce debt introduced in the previous milestone
     - Address critical issues uncovered in the previous milestone
     - Plan the milestone
-- **Week 2, 3, ...**
+- **Week 2, 3
     - Work according to the plan
 - **Final Week**
     - Test new features according to a test plan 
