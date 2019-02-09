@@ -4,7 +4,7 @@ This project has a semester-long high level [Roadmap](https://github.com/CSUF-AC
 ## Milestones
 We will work in monthly iterations on the items on the roadmap. We will begin a [milestone](https://github.com/CSUF-ACM/flow/milestones) on a Monday and end on a Friday, meaning that each milestone can have a different duration, depending on how the weeks align.
 
-At the end of each milestone, we want to have a version of Code that can be used by the Code community. The work planned during a milestone is captured in the milestone plan (see [Milestone Plans](https://github.com/CSUF-ACM/flow/wiki/Milestone-Plans)). Plans consist of prioritized enhancements (features) and bugs to fix.
+At the end of each milestone, we want to have a version of Flow that can be used by the community. The work planned during a milestone is captured in the milestone plan (see [Milestone Plans](https://github.com/CSUF-ACM/flow/wiki/Milestone-Plans)). Plans consist of prioritized enhancements (features) and bugs to fix.
 
 Enhancements are considered done if:
 - The Flutter project is able to run locally with the enhancement
