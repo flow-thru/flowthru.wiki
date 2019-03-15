@@ -16,13 +16,15 @@ Features are considered done if:
 Work is done in weekly segments:
 
 - **Week 1**
-    - Create Milestone branch
+    - Begin milestone on master branch
     - Reduce debt introduced in the previous milestone
     - Address critical issues uncovered in the previous milestone
     - Plan the milestone
 - **Week 2, 3**
     - Work according to the plan
 - **Final Week**
-    - Test new features according to a test plan 
+    - Create [release branch](https://github.com/CSUF-ACM/flow/wiki/Release-Process/)
+    - Apply finishing touches to release branch
+    - Merge release branch to master
     - Update user documentation (if needed)
-    - Merge Milestone branch to master
+    - Create release
