@@ -8,4 +8,3 @@
 * [Development Process](https://github.com/CSUF-ACM/fluid/wiki/Development-Process)
 * [How to Contribute](https://github.com/CSUF-ACM/fluid/wiki/How-to-Contribute)
 * [Feedback Channels](https://github.com/CSUF-ACM/fluid/wiki/Feedback-Channels)
-* [Coding Guidelines](https://github.com/CSUF-ACM/fluid/wiki/Coding-Guidelines)
