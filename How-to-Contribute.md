@@ -7,9 +7,7 @@ If you want to understand how Flow works or want to debug an issue, you'll want 
 
 ### Prerequisites 
 - [Git](https://git-scm.com/downloads)
-- [Flutter](https://flutter.dev/docs/get-started/install)
 - [VS Code](https://code.visualstudio.com/download)
-- [Flutter VS Code Extension](https://marketplace.visualstudio.com/items?itemName=Dart-Code.flutter)
 
 ### Debug and Run 
 Open the cloned repository in VS Code by clicking **File** > **Open...**
