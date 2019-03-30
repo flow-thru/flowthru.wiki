@@ -13,3 +13,7 @@ If you want to understand how Flow works or want to debug an issue, you'll want 
 Open the cloned repository in VS Code by clicking **File** > **Open...**
 
 Run the project clicking **Debug** > **Start Debugging** from the main IDE window.
+
+## Resources
+- [Docker Udemy Course](https://www.udemy.com/docker-mastery/?couponCode=BESTEVA2018)
+- [MERN Stack Udemy Course](https://www.udemy.com/mern-stack-front-to-back/?couponCode=TRAVERSYMEDIA)
