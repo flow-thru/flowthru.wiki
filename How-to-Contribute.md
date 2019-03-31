@@ -33,7 +33,9 @@ Run the project clicking **Debug** > **Start Debugging** from the main IDE windo
     - package.json
     - Node modules
     - Dependencies and dev dependencies
-    - 
+    - Managing modules
+    - Semantic versioning
+    - Global vs local modules
 - [Express.js Crash Course](https://www.youtube.com/watch?v=L72fhGm1tfE)
     - Static webpage
     - Creating an API
