@@ -23,6 +23,10 @@ Run the project clicking **Debug** > **Start Debugging** from the main IDE windo
     - Objects
     - Types and Grammar
     - Async
+- [JavaScript Object Notation (JSON)](https://youtu.be/wI1CWzNtE-M)
+     - JavaScript Objects
+     - JSON format
+     - Asynchronous JavaScript and XML (AJAX)
 
 #### Back end
 - [Node.js Crash Course](https://www.youtube.com/watch?v=fBNz5xF-Kx4&t=388s)
