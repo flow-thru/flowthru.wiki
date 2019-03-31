@@ -29,6 +29,7 @@ Run the project clicking **Debug** > **Start Debugging** from the main IDE windo
     - Node.js APIs
     - HTTP server
     - Deploying on Heroku
+- [Node Package Manager (NPM)](https://youtu.be/jHDhaSSKmB0)
 - [Express.js Crash Course](https://www.youtube.com/watch?v=L72fhGm1tfE)
     - Static webpage
     - Creating an API
