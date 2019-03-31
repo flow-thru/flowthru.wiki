@@ -17,7 +17,14 @@ Run the project clicking **Debug** > **Start Debugging** from the main IDE windo
 ## Resources (in recommended order)
 - [JavaScript Book Series](https://github.com/getify/You-Dont-Know-JS/)
 - [Node.js Crash Course](https://www.youtube.com/watch?v=fBNz5xF-Kx4&t=388s)
+    - Node.js API
+    - HTTP server
+    - Deploying on Heroku
 - [Express.js Crash Course](https://www.youtube.com/watch?v=L72fhGm1tfE)
+    - Static webpage
+    - Creating an API
+    - Middleware
+    - GET, POST, PUT methods
 - [React Crash Course](https://www.youtube.com/watch?v=sBws8MSXN7A&t=11s)
 - [MongoDB Crash Course](https://www.youtube.com/watch?v=pWbMrx5rVBE)
 - [MERN Stack Udemy Course](https://www.udemy.com/mern-stack-front-to-back/?couponCode=TRAVERSYMEDIA)
