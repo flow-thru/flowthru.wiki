@@ -17,6 +17,10 @@ Run the project clicking **Debug** > **Start Debugging** from the main IDE windo
 ## Resources (in recommended order)
 - [JavaScript Book Series](https://github.com/getify/You-Dont-Know-JS/)
 - [Node.js Crash Course](https://www.youtube.com/watch?v=fBNz5xF-Kx4&t=388s)
+    - Create Node.js project 
+    - Popular Node.js APIs
+    - Create simple HTML server
+    - Deploy on Heroku
 - [Express.js Crash Course](https://www.youtube.com/watch?v=L72fhGm1tfE)
 - [React Crash Course](https://www.youtube.com/watch?v=sBws8MSXN7A&t=11s)
 - [MongoDB Crash Course](https://www.youtube.com/watch?v=pWbMrx5rVBE)
