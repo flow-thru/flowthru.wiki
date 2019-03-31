@@ -14,10 +14,19 @@ Open the cloned repository in VS Code by clicking **File** > **Open...**
 
 Run the project clicking **Debug** > **Start Debugging** from the main IDE window.
 
-## Resources (in recommended order)
+## Resources
+
+#### Javascript
 - [JavaScript Book Series](https://github.com/getify/You-Dont-Know-JS/)
+    - Getting Started
+    - Scopes and Closures
+    - Objects
+    - Types and Grammar
+    - Async
+
+#### Back end
 - [Node.js Crash Course](https://www.youtube.com/watch?v=fBNz5xF-Kx4&t=388s)
-    - Node.js API
+    - Node.js APIs
     - HTTP server
     - Deploying on Heroku
 - [Express.js Crash Course](https://www.youtube.com/watch?v=L72fhGm1tfE)
@@ -25,8 +34,15 @@ Run the project clicking **Debug** > **Start Debugging** from the main IDE windo
     - Creating an API
     - Middleware
     - GET, POST, PUT methods
-- [React Crash Course](https://www.youtube.com/watch?v=sBws8MSXN7A&t=11s)
+    - Templates
 - [MongoDB Crash Course](https://www.youtube.com/watch?v=pWbMrx5rVBE)
+
+#### Front end
+- [React Crash Course](https://www.youtube.com/watch?v=sBws8MSXN7A&t=11s)
+
+#### Full stack
 - [MERN Stack Udemy Course](https://www.udemy.com/mern-stack-front-to-back/?couponCode=TRAVERSYMEDIA)
+
+#### DevOps
 - [Docker Udemy Course](https://www.udemy.com/docker-mastery/?couponCode=BESTEVA2018)
 - [Git & GitHub Crash Course](https://www.youtube.com/watch?v=SWYqp7iY_Tc)
