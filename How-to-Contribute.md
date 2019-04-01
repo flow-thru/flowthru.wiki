@@ -50,7 +50,6 @@ Run the project clicking **Debug** > **Start Debugging** from the main IDE windo
     - Documents
     - Collections
     - Collection manipulation
-    - 
 
 #### Front end
 - [React Crash Course](https://www.youtube.com/watch?v=sBws8MSXN7A&t=11s)
@@ -59,5 +58,13 @@ Run the project clicking **Debug** > **Start Debugging** from the main IDE windo
 - [MERN Stack Udemy Course](https://www.udemy.com/mern-stack-front-to-back/?couponCode=TRAVERSYMEDIA)
 
 #### DevOps
+- [Docker Introduction [1]](https://youtu.be/Kyx2PsuwomE)
+    - Containers
+    - DockerHub
+    - Volumes
+    - Dockerfile
+- [Docker Introduction [2]]
+    - Compose
+    - Digital Ocean Deployment
 - [Docker Udemy Course](https://www.udemy.com/docker-mastery/?couponCode=BESTEVA2018)
 - [Git & GitHub Crash Course](https://www.youtube.com/watch?v=SWYqp7iY_Tc)
