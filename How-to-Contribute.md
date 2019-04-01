@@ -63,7 +63,7 @@ Run the project clicking **Debug** > **Start Debugging** from the main IDE windo
     - DockerHub
     - Volumes
     - Dockerfile
-- [Docker Introduction [2]]
+- [Docker Introduction [2]](https://youtu.be/hP77Rua1E0c)
     - Compose
     - Digital Ocean Deployment
 - [Docker Udemy Course](https://www.udemy.com/docker-mastery/?couponCode=BESTEVA2018)
