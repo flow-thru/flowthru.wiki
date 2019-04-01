@@ -47,6 +47,10 @@ Run the project clicking **Debug** > **Start Debugging** from the main IDE windo
     - GET, POST, PUT methods
     - Templates
 - [MongoDB Crash Course](https://www.youtube.com/watch?v=pWbMrx5rVBE)
+    - Documents
+    - Collections
+    - Collection manipulation
+    - 
 
 #### Front end
 - [React Crash Course](https://www.youtube.com/watch?v=sBws8MSXN7A&t=11s)
