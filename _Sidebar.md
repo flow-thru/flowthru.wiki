@@ -7,4 +7,5 @@
 #### Contributing
 * [Development Process](https://github.com/CSUF-ACM/fluid/wiki/Development-Process)
 * [How to Contribute](https://github.com/CSUF-ACM/fluid/wiki/How-to-Contribute)
+* [Resources & Tutorials](https://github.com/CSUF-ACM/flow/wiki/Resources)
 * [Feedback Channels](https://github.com/CSUF-ACM/fluid/wiki/Feedback-Channels)
