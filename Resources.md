@@ -1,4 +1,4 @@
-#### Javascript
+## Javascript
 - [JavaScript Book Series](https://github.com/getify/You-Dont-Know-JS/)
     - Getting Started
     - Scopes and Closures
@@ -10,7 +10,7 @@
      - JSON format
      - Asynchronous JavaScript and XML (AJAX)
 
-#### Back end
+## Back end
 - [Node.js Introduction](https://www.youtube.com/watch?v=fBNz5xF-Kx4&t=388s)
     - Node.js APIs
     - HTTP server
@@ -36,7 +36,7 @@
     - Insert, Select, Update, Delete
 - [PostgreSQL Documentation](https://www.postgresql.org/docs/)
 
-#### Front end
+## Front end
 - [HTML Crash Course](https://www.youtube.com/watch?v=UB1O30fR-EE)
 - [CSS Crash Course](https://www.youtube.com/watch?v=yfoY53QXEnI)
 - [React Introduction](https://www.youtube.com/watch?v=sBws8MSXN7A&t=11s)
