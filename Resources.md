@@ -37,5 +37,7 @@
 - [PostgreSQL Documentation](https://www.postgresql.org/docs/)
 
 #### Front end
+- [HTML Crash Course](https://www.youtube.com/watch?v=UB1O30fR-EE)
+- [CSS Crash Course](https://www.youtube.com/watch?v=yfoY53QXEnI)
 - [React Introduction](https://www.youtube.com/watch?v=sBws8MSXN7A&t=11s)
 - [React Documentation](https://reactjs.org/docs/getting-started.html)
