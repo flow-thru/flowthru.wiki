@@ -16,7 +16,7 @@
     - HTTP server
     - Deploying on Heroku
 - [Node.js API](https://nodejs.org/en/docs/) [Documentation]
-- [Node Package Manager (NPM) Introduction [Video]](https://youtu.be/jHDhaSSKmB0)
+- [Node Package Manager (NPM) Introduction](https://youtu.be/jHDhaSSKmB0) [Video]
     - package.json
     - Node modules
     - Dependencies and dev dependencies
