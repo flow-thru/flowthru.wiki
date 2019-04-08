@@ -7,7 +7,7 @@ We will work in bi-monthly iterations on the items on the roadmap. We will begin
 At the end of each milestone, we want to have a version of Flow that can be used by the community. The work planned during a milestone is captured in the milestone plan (see [Milestone Plans](https://github.com/CSUF-ACM/flow/wiki/Milestone-Plans)). Plans consist of prioritized features and bugs to fix.
 
 Features are considered done if:
-- The Flutter project is able to run locally with the feature
+- The project is able to run locally with the feature
 - The test(s) have been implemented for the feature
 - The [server build](https://travis-ci.com/CSUF-ACM/flow) passes
 - Documentation (if needed) has been implemented/updated for the feature
