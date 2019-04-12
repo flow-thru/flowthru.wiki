@@ -1,3 +1,5 @@
+Flow is built using the PERN stack (PosgreSQL, Express.js, React.js, Node.js). Below are useful resources when getting started with the development stack.
+
 ## Javascript
 - [JavaScript Series](https://github.com/getify/You-Dont-Know-JS/) [Book]
 - [JavaScript Object Notation (JSON)](https://youtu.be/wI1CWzNtE-M) [Video]
