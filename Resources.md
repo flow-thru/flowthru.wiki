@@ -11,6 +11,7 @@
 - [Express.js API](https://expressjs.com/en/api.html#express) [Documentation]
 - [PostgreSQL Introduction](https://www.youtube.com/playlist?list=PL-osiE80TeTsKOdPrKeSOp4rN3mza8VHN) [Video Series]
 - [PostgreSQL API](https://www.postgresql.org/docs/) [Documentation]
+- [Postman](https://www.youtube.com/playlist?list=PLhW3qG5bs-L-oT0GenwPLcJAPD_SiFK3C)
 
 ## Front end
 - [HTML Introduction](https://www.youtube.com/watch?v=UB1O30fR-EE) [Video]
