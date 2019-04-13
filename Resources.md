@@ -16,7 +16,9 @@ Flow is built using the PERN stack (PosgreSQL, Express.js, React.js, Node.js). B
 - [Postman [Video Series]](https://www.youtube.com/playlist?list=PLhW3qG5bs-L-oT0GenwPLcJAPD_SiFK3C)
 
 ## Front end
-- [HTML Introduction](https://www.youtube.com/watch?v=UB1O30fR-EE) [Video]
+- [HTML Introduction [Video]](https://www.youtube.com/watch?v=UB1O30fR-EE) [Video]
 - [CSS Introduction](https://www.youtube.com/watch?v=yfoY53QXEnI) [Video]
+- [Bootstrap](https://www.youtube.com/watch?v=5GcQtLDGXy8) [Video]
+- [Bootstrap](https://getbootstrap.com/docs/4.1/getting-started/introduction/) [Documentation]
 - [React Introduction](https://www.youtube.com/watch?v=sBws8MSXN7A&t=11s) [Video]
 - [React API](https://reactjs.org/docs/getting-started.html) [Documentation]
