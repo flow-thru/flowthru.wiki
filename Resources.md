@@ -13,7 +13,7 @@ Flow is built using the PERN stack (PosgreSQL, Express.js, React.js, Node.js). B
 - [Express.js API](https://expressjs.com/en/api.html#express) [Documentation]
 - [PostgreSQL Introduction](https://www.youtube.com/playlist?list=PL-osiE80TeTsKOdPrKeSOp4rN3mza8VHN) [Video Series]
 - [PostgreSQL API](https://www.postgresql.org/docs/) [Documentation]
-- [Postman [Video Series]](https://www.youtube.com/playlist?list=PLhW3qG5bs-L-oT0GenwPLcJAPD_SiFK3C)
+- [Postman](https://www.youtube.com/playlist?list=PLhW3qG5bs-L-oT0GenwPLcJAPD_SiFK3C) [Video Series]
 
 ## Front end
 - [HTML Introduction [Video]](https://www.youtube.com/watch?v=UB1O30fR-EE) [Video]
