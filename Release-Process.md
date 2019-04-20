@@ -1,4 +1,4 @@
-This page describes how we use branches and tags with every new [release](https://github.com/CSUF-ACM/flow/releases).
+This page describes how we use branches and tags with every new [release](https://github.com/flow-thru/flow/releases).
 
 ### Example
 
