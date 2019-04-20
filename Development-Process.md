@@ -16,7 +16,7 @@ Features are considered done if:
 Work is done in weekly segments:
 
 - **Week 1**
-    - Begin milestone on master branch
+    - Create milestone branch and develop on milestone branch
     - Reduce debt introduced in the previous milestone
     - Address critical issues uncovered in the previous milestone
     - Plan the milestone
