@@ -1,15 +1,15 @@
 ## Roadmap
-This project has a 6 month high level [Roadmap](https://github.com/CSUF-ACM/flow/wiki/Roadmap) which defines high level features to be addressed in this timeframe.
+This project has a 6 month high level [Roadmap](https://github.com/flow-thru/flow/wiki/Roadmap) which defines high level features to be addressed in this timeframe.
 
 ## Milestones
-We will work in bi-monthly iterations on the items on the roadmap. We will begin a [milestone](https://github.com/CSUF-ACM/flow/milestones) on a Friday and end on a Friday, meaning that each milestone can have a different duration, depending on how the weeks align.
+We will work in bi-monthly iterations on the items on the roadmap. We will begin a [milestone](https://github.com/flow-thru/flow/milestones) on a Friday and end on a Friday, meaning that each milestone can have a different duration, depending on how the weeks align.
 
-At the end of each milestone, we want to have a version of Flow that can be used by the community. The work planned during a milestone is captured in the milestone plan (see [Milestone Plans](https://github.com/CSUF-ACM/flow/wiki/Milestone-Plans)). Plans consist of prioritized features and bugs to fix.
+At the end of each milestone, we want to have a version of Flow that can be used by the community. The work planned during a milestone is captured in the milestone plan (see [Milestone Plans](https://github.com/flow-thru/flow/wiki/Milestone-Plans)). Plans consist of prioritized features and bugs to fix.
 
 Features are considered done if:
 - The project is able to run locally with the feature
 - The test(s) have been implemented for the feature
-- The [server build](https://travis-ci.com/CSUF-ACM/flow) passes
+- The [server build](https://travis-ci.com/flow-thru/flow) passes
 - Documentation (if needed) has been implemented/updated for the feature
 
 ## Inside a Milestone
@@ -23,7 +23,7 @@ Work is done in weekly segments:
 - **Week 2, 3**
     - Work according to the plan
 - **Final Week**
-    - Create [release branch](https://github.com/CSUF-ACM/flow/wiki/Release-Process/)
+    - Create [release branch](https://github.com/flow-thru/flow/wiki/Release-Process/)
     - Apply finishing touches to release branch
     - Merge release branch to master
     - Update user documentation (if needed)
