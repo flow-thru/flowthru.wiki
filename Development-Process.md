@@ -4,7 +4,7 @@ This project has a 6 month high level [Roadmap](https://github.com/flow-thru/flo
 ## Milestones
 We will work in bi-monthly iterations on the items on the roadmap. We will begin a [milestone](https://github.com/flow-thru/flow/milestones) on a Friday and end on a Friday, meaning that each milestone can have a different duration, depending on how the weeks align.
 
-At the end of each milestone, we want to have a version of Flow that can be used by the community. The work planned during a milestone is captured in the milestone plan (see [Milestone Plans](https://github.com/flow-thru/flow/wiki/Milestone-Plans)). Plans consist of prioritized features and bugs to fix.
+At the end of each milestone, we want to have a version of flow that can be used by the community. The work planned during a milestone is captured in the milestone plan (see [Milestone Plans](https://github.com/flow-thru/flow/wiki/Milestone-Plans)). Plans consist of prioritized features and bugs to fix.
 
 Features are considered done if:
 - The project is able to run locally with the feature
