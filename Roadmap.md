@@ -4,8 +4,8 @@ Legend of annotations:
 
 | Mark | Description |
 | ------------- | ------------- |
-| bullet | work not started |
-| check mark | work completed |
+| • | work not started |
+| ✓ | work completed |
 | :runner: | on-going work |
 
 
