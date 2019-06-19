@@ -1,5 +1,3 @@
-# Fall 2019 Roadmap
-
 As we go we learn and our assessment of some of the topics listed changes. Thus, we may add or drop topics as we go.
 
 Legend of annotations:
@@ -10,6 +8,8 @@ Legend of annotations:
 | check mark | work completed |
 | :runner: | on-going work |
 
+
+# Fall 2019 Roadmap
 ### DevOps
 - AWS migration
 
