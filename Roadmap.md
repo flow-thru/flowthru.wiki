@@ -16,6 +16,8 @@ Legend of annotations:
 
 ## Back-end
 #### Database design
+- Entity relationship
+- Relational model
 #### User accounts
 #### Google sign in
 #### Google calendar integration
@@ -26,6 +28,10 @@ Legend of annotations:
 
 ## Front-end
 #### Page Template
+- Sign in
+- Account settings
+- Search bar & filters
+- Navbar
 #### Home page
 #### Explore Events page
 #### Explore Organizations page
