@@ -10,14 +10,11 @@ Legend of annotations:
 
 
 # Fall 2019 Roadmap
-## DevOps
 #### AWS
-- Create instances
-
-## Back-end
+:runner: Create instances
 #### Database design
-- Entity relationship
-- Relational model
+:runner: Entity relationship
+:runner: Relational model
 #### User accounts
 #### Google sign in
 #### Google calendar integration
@@ -25,10 +22,8 @@ Legend of annotations:
 #### Google form integration
 #### Email subscriptions
 #### SMS subscriptions
-
-## Front-end
 #### Page Template
-- Sign in
+:runner: Sign in
 - Account settings
 - Search bar & filters
 - Navbar
