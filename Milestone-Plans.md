@@ -1,2 +1,2 @@
- ### Month#1 - Month#2
+ ### June - August
 - [Milestone Plan](https://github.com/flow-thru/flow/issues/10)
