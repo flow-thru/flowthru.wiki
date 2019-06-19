@@ -10,7 +10,7 @@ Legend of annotations:
 | check mark | work completed |
 | :runner: | on-going work |
 
-### Dev ops
+### DevOps
 - AWS migration
 
 ### Back-end
