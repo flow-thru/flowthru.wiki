@@ -25,6 +25,7 @@ Legend of annotations:
 #### SMS subscriptions
 
 ## Front-end
+#### Page Template
 #### Home page
 #### Explore Events page
 #### Explore Organizations page
