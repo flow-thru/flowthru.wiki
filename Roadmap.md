@@ -10,22 +10,23 @@ Legend of annotations:
 
 
 # Fall 2019 Roadmap
-### DevOps
-- AWS migration
+## DevOps
+#### AWS
+- Create instances
 
-### Back-end
-- Database design
-- User accounts
-- Google sign in
-- Google calendar integration
-- Google spreadsheet integration
-- Google form integration
-- Email subscriptions
-- SMS subscriptions
+## Back-end
+#### Database design
+#### User accounts
+#### Google sign in
+#### Google calendar integration
+#### Google spreadsheet integration
+#### Google form integration
+#### Email subscriptions
+#### SMS subscriptions
 
-### Front-end
-- Home page
-- Explore Events page
-- Explore Organizations page
-- Organization landing page
-- Events landing page
+## Front-end
+#### Home page
+#### Explore Events page
+#### Explore Organizations page
+#### Organization landing page
+#### Events landing page
