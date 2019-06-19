@@ -23,10 +23,10 @@ Legend of annotations:
 #### Email subscriptions
 #### SMS subscriptions
 #### Page Template
-- :runner: Sign in  
+- Sign in  
 - Account settings
 - Search bar & filters
-- Navbar
+- :runner: Navbar
 #### Home page
 #### Explore Events page
 #### Explore Organizations page
