@@ -1,4 +1,4 @@
-flow is built using the PERN stack (PosgreSQL, Express.js, React.js, Node.js). Below are useful resources when getting started with the development stack.
+flowthru is built using PosgreSQL, Golang, and React.js. Below are useful resources when getting started with the development stack.
 
 ## Languages
 - [You Don't Know JS](https://github.com/getify/You-Dont-Know-JS/)
