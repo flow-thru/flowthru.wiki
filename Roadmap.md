@@ -1,4 +1,4 @@
-# Spring 2019 Roadmap
+# Fall 2019 Roadmap
 
 As we go we learn and our assessment of some of the topics listed changes. Thus, we may add or drop topics as we go.
 
