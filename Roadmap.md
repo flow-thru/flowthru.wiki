@@ -10,3 +10,22 @@ Legend of annotations:
 | check mark | work completed |
 | :runner: | on-going work |
 
+### Dev ops
+- AWS migration
+
+### Back-end
+- Database design
+- User accounts
+- Google sign in
+- Google calendar integration
+- Google spreadsheet integration
+- Google form integration
+- Email subscriptions
+- SMS subscriptions
+
+### Front-end
+- Home page
+- Explore Events page
+- Explore Organizations page
+- Organization landing page
+- Events landing page
