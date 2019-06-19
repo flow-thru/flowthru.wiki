@@ -1,4 +1,4 @@
-As we go we learn and our assessment of some of the topics listed changes. Thus, we may add or drop topics as we go.
+As we go, we learn, therefore our assessment of some of the topics listed will change. We may add or drop topics as we go.
 
 Legend of annotations:
 
