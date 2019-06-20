@@ -10,6 +10,9 @@ Legend of annotations:
 
 
 # Fall 2019 Roadmap
+#### GitHub
+- Code of conduct markdown file
+- Contribution markdown file
 #### AWS
 - :runner: Create instances
 #### Database design
