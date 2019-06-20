@@ -24,14 +24,18 @@ Legend of annotations:
 #### Google calendar integration
 #### Google spreadsheet integration
 #### Google form integration
-#### Email subscriptions
-#### SMS subscriptions
-#### Page Template
-- Sign in  
-- Account settings
+#### Notifications
+- Email subscriptions
+- SMS subscriptions
+#### Page Accessories
+- Header
+- Sign in 
+- Sidebar
+- Footer
 - Search bar & filters
 - :runner: Navbar
 #### Home page
+- Slider
 #### Explore Events page
 #### Explore Organizations page
 #### Organization landing page
