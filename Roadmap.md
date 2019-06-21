@@ -51,7 +51,8 @@ Legend of annotations:
 - Design and implement a Sidebar
 - Create a Footer
     - This should contain branding, contact information, and information about the application
-- Search bar & filters
+- Integrate a search bar & filters
+    - Will be used to search for organizations, events, and users
 - :runner: Design and implement a Navbar
     - The navbar should contain useful redirects, such as one to the homepage, organizations, events, and calendar
 
