@@ -15,7 +15,7 @@ Legend of annotations:
 - Code of conduct markdown file
 - Contribution markdown file
 #### AWS
-- :runner: Create instances
+- :runner: Create beanstalk application
 #### Database design
 - Entity relationship  
 - Relational model
