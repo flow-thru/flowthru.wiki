@@ -45,7 +45,6 @@ Legend of annotations:
 - Implement a feature that sends email notifications to users based on their subscribed organizations' activity.
 - Implement a feature that sends SMS notification to users based on their subscriptions
 #### Page Accessories
-- Create a header if deemed necessary
 - Create a Sign in / Account button
     - Used to redirect to a sign in page or to access account information
 - Design and implement a Sidebar
