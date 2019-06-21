@@ -2,8 +2,6 @@ This page describes how we use branches and tags with every new [release](https:
 
 A major.milestone.minor versioning scheme is utilized; where "major" signifies a major release, "milestone" signifies the completed milestone number, and "minor" signifies patches.
 
-### Example
-
 1. When the milestone is started, a branch is created: milestone/_duration_.
 2. Features will be continuously merged and tested in that branch during the lifespan of the milestone.
 3. When the milestone is complete, a release branch is created: release/x.**x**.
