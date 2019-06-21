@@ -1,4 +1,4 @@
-flowthru is built using PosgreSQL, Golang, and Javascript. Below are useful resources when getting started with the development stack.
+flowthru is built using Go, Javascript, and PostgreSQL. Below are useful resources when getting started with the development stack.
 
 ## Languages
 - [You Don't Know JS](https://github.com/getify/You-Dont-Know-JS/)
