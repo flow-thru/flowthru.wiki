@@ -53,10 +53,11 @@ Legend of annotations:
     - This should contain branding, contact information, and information about the application
 - Integrate a search bar & filters
     - Will be used to search for organizations, events, and users
-- :runner: Design and implement a Navbar
+- Design and implement a Navbar
     - The navbar should contain useful redirects, such as one to the homepage, organizations, events, and calendar
 
 #### Home page
+- :runner: Design the layout of the home page
 - Create a Slider on the homepage that links to useful resources and displays image
 #### Explore Events page
 #### Explore Organizations page
