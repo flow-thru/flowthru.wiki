@@ -15,14 +15,14 @@ Legend of annotations:
 - Code of conduct markdown file
 - Contribution markdown file
 #### AWS
-- :runner: Create beanstalk application
+- :runner: Create Elastic Beanstalk (EB) web application
+- Create Relational Database Service (RDB) instance
 #### Docker
 - Create docker-compose file for local development
 - Create DockerFile for front and back end applications
-#### Database
+#### Persistent Data Storage
 - Entity relationship design
 - Relational model design
-- Initial database configuration
 #### User accounts
 #### Google sign in
 #### Google calendar integration
