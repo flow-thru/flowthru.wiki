@@ -16,9 +16,13 @@ Legend of annotations:
 - Contribution markdown file
 #### AWS
 - :runner: Create beanstalk application
-#### Database design
-- Entity relationship  
-- Relational model
+#### Docker
+- Create docker-compose file for local development
+- Create DockerFile for front and back end applications
+#### Database
+- Entity relationship design
+- Relational model design
+- Initial database configuration
 #### User accounts
 #### Google sign in
 #### Google calendar integration
