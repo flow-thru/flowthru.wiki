@@ -20,6 +20,9 @@ Legend of annotations:
 #### Docker
 - Create docker-compose file for local development
 - Create DockerFile for front and back end applications
+#### Continuous Integration / Continuous Deployment
+- Design CI/CD pipeline with Travis CI and AWS
+- Design testing pipeline
 #### Persistent Data Storage
 - Entity relationship design
 - Relational model design
