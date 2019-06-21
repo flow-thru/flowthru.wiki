@@ -45,10 +45,12 @@ Legend of annotations:
 - Implement a feature that sends email notifications to users based on their subscribed organizations' activity.
 - Implement a feature that sends SMS notification to users based on their subscriptions
 #### Page Accessories
-- Header
-- Sign in 
-- Sidebar
-- Footer
+- Create a header if deemed necessary
+- Create a Sign in / Account button
+    - Used to redirect to a sign in page or to access account information
+- Design and implement a Sidebar
+- Create a Footer
+    - This should contain branding, contact information, and information about the application
 - Search bar & filters
 - :runner: Design and implement a Navbar
     - The navbar should contain useful redirects, such as one to the homepage, organizations, events, and calendar
