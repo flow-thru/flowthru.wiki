@@ -16,6 +16,7 @@ Legend of annotations:
 - Create "Pipelines" wiki page. This page will explain and draw out the pipelines that are being using for the development of flowthru.
 - Complete the CODE_OF_CONDUCT.md file. This will guide developers by providing guidelines on what to do & not to do.
 - Complete CONTRIBUTING.md file. This will give potential developers a detailed explanation on how they can contribute to the codebase.
+- Rework "How to Contribute" wiki page. It is now outdated since the major revisions of the application
 
 #### AWS
 - Create an Elastic Beanstalk (EB) web application
