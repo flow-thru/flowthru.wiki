@@ -1,6 +1,6 @@
 There are many ways to contribute to the project: logging bugs, submitting pull requests, reporting issues, and creating suggestions.
 
-After cloning and building the repo, check out the issues list. If you are contributing significant changes, please discuss with the assignee of the issue first before starting to work on the issue. Mention the issue number and link it when creating a pull request.
+After cloning and building the milestone branch, check out the issues list. If you are contributing significant changes, please discuss with the assignee of the issue first before starting to work on the issue. Mention the issue number and link it when creating a pull request.
 
 ## Debugging and Running
 If you want to understand how flowthru works or want to debug an issue, you'll want to get the source, run it, and make modifications locally. 
