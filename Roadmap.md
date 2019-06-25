@@ -21,20 +21,18 @@ Legend of annotations:
 - Complete CONTRIBUTING.md file. This will give potential developers a detailed explanation on how they can contribute to the codebase.
 - Rework "How to Contribute" wiki page. It is now outdated since the major revisions of the application
 
-#### AWS
-- Create an Elastic Beanstalk (EB) web application
+#### Cloud
+- Create an AWS Elastic Beanstalk (EB) web application
     - :runner: Host the DockerFile for the client side of the application
     - Host the DockerFile for the client side of the application
-- Create Relational Database Service (RDB) instance so the application can have persistent data storage
+- Create AWS Relational Database Service (RDB) instance so the application can have persistent data storage
 
-#### Docker
+#### DevOps
 - Create docker-compose.yml file for local development
     - The file will create a React front-end, Buffalo back-end, and PostgreSQL data store for local testing purposes
 - :runner: Create DockerFile for front-end application
 - Create DockerFile for back-end application
 - Create DockerFile for persistent data store
-
-#### Continuous Integration / Continuous Deployment (CI/CD)
 - Create Travis CI/CD pipelines
     - Implement testing
     - Implement deployment to AWS
