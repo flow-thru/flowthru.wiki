@@ -11,6 +11,9 @@ Legend of annotations:
 
 # Fall 2019 Roadmap
 
+#### ACM Project Jam
+- Presentation that explains the purpose of the project, outlines the development process so students know how to get involved
+
 #### GitHub
 - Create "What is flowthru" wiki page. It must contain detailed explanation on the application, its features, and what it aims to solve.
 - Create "Pipelines" wiki page. This page will explain and draw out the pipelines that are being using for the development of flowthru.
@@ -43,15 +46,15 @@ Legend of annotations:
 - Create an entity relationship design for the relational database
 - Create a relational model design for the relational database
 
-#### User accounts
+#### Social Network
+- User profile
 
-#### Google sign in
-
-#### Google calendar integration
-
-#### Google spreadsheet integration
-
-#### Google form integration
+#### Application Programming Interfaces (APIs)
+- Google sign in
+- Google calendar integration
+- Google spreadsheet integration
+- Google form integration
+- Twilio integration
 
 #### Notifications
 - Implement a feature that sends email notifications to users based on their subscribed organizations' activity.
@@ -64,16 +67,12 @@ Legend of annotations:
 - Integrate a search bar & filters. Will be used to search for organizations, events, and users
 - Design and implement a navigation bar. The navigation bar should contain useful redirects, such as one to the homepage, organizations, events, and calendar
 
-#### Home page
+#### Web Pages
 - :runner: Design the layout of the home page
 - Create a Slider on the homepage that links to useful resources and displays image
     - Have the slider display redirects
     - Have the slider display relevant images
-
-#### Explore Events page
-
-#### Explore Organizations page
-
-#### Organization landing page
-
-#### Events landing page
+- Explore Events page
+- Explore Organizations page
+- Organization landing page
+- Events landing page
