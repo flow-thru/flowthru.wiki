@@ -30,7 +30,7 @@ Legend of annotations:
 #### Docker
 - Create docker-compose.yml file for local development
     - The file will create a React front-end, Buffalo back-end, and PostgreSQL data store for local testing purposes
-- Create DockerFile for front-end application
+- :runner: Create DockerFile for front-end application
 - Create DockerFile for back-end application
 - Create DockerFile for persistent data store
 
