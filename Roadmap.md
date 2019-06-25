@@ -13,7 +13,7 @@ Legend of annotations:
 
 #### ACM Project Jam
 - Presentation that explains the purpose of the project and how students can get involved
-- Presentation that outlines the development process
+- Presentation that outlines the development process, specifically milestones
 - Presentation that outlines GitHub
 
 #### GitHub
