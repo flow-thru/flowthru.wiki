@@ -34,7 +34,7 @@ Legend of annotations:
 - Create DockerFile for back-end application
 - Create DockerFile for persistent data store
 
-#### Continuous Integration / Continuous Deployment
+#### Continuous Integration / Continuous Deployment (CI/CD)
 - Create Travis CI/CD pipelines
     - Implement testing
     - Implement deployment to AWS
