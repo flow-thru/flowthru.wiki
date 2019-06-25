@@ -29,7 +29,6 @@ Legend of annotations:
 
 #### DevOps
 - Create docker-compose.yml file for local development
-    - The file will create a React front-end, Buffalo back-end, and PostgreSQL data store for local testing purposes
 - :runner: Create DockerFile for front-end application
 - Create DockerFile for back-end application
 - Create DockerFile for persistent data store
@@ -45,14 +44,14 @@ Legend of annotations:
 - Create a relational model design for the relational database
 
 #### Social Network
-- User profile
+- User profiles
 
 #### Application Programming Interfaces (APIs)
-- Google sign in
-- Google calendar integration
-- Google spreadsheet integration
-- Google form integration
-- Twilio integration
+- Integrate Google sign in
+- Integrate Google calendar
+- Integrate Google spreadsheet
+- Integrate Google form
+- Integrate Twilio
 
 #### Notifications
 - Implement a feature that sends email notifications to users based on their subscribed organizations' activity.
