@@ -47,15 +47,16 @@ Legend of annotations:
 - Create an entity relationship design for the relational database
 - Create a relational model design for the relational database
 
-#### Social Network
-- User profiles
+#### Users
+- Design user profiles 
 
-#### Application Programming Interfaces (APIs)
-- Integrate Google sign in
-- Integrate Google calendar
-- Integrate Google spreadsheet
-- Integrate Google form
-- Integrate Twilio
+#### Organizations
+- Design structure of organization profiles
+- Design structure of organization management system
+
+#### Events
+- Design structure of event management system
+
 
 #### Notifications
 - Implement a feature that sends email notifications to users based on their subscribed organizations' activity.
