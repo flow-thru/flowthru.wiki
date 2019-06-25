@@ -22,6 +22,8 @@ Legend of annotations:
 - Complete the CODE_OF_CONDUCT.md file. This will guide developers by providing guidelines on what to do & not to do.
 - Complete CONTRIBUTING.md file. This will give potential developers a detailed explanation on how they can contribute to the codebase.
 - Rework "How to Contribute" wiki page. It is now outdated since the major revisions of the application
+- Create README.md for art repository
+- Create README.md for design repository
 
 #### Cloud
 - Create an AWS Elastic Beanstalk (EB) web application
