@@ -17,11 +17,12 @@ Legend of annotations:
 - Presentation that outlines GitHub use for flowthru
 
 #### GitHub
-- Create "What is flowthru" wiki page. It must contain detailed explanation on the application, its features, and what it aims to solve.
-- Create "Pipelines" wiki page. This page will explain and draw out the pipelines that are being using for the development of flowthru.
+- Complete the initial state of the wiki
+    - Create "What is flowthru" wiki page. It must contain detailed explanation on the application, its features, and what it aims to solve.
+    - Create "Pipelines" wiki page. This page will explain and draw out the pipelines that are being using for the development of flowthru.
+    - Rework "How to Contribute" wiki page. It is now outdated since the major revisions of the application
 - Complete the CODE_OF_CONDUCT.md file. This will guide developers by providing guidelines on what to do & not to do.
 - Complete CONTRIBUTING.md file. This will give potential developers a detailed explanation on how they can contribute to the codebase.
-- Rework "How to Contribute" wiki page. It is now outdated since the major revisions of the application
 - Create README.md for art repository
 - Create README.md for design repository
 
