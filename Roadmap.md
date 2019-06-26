@@ -49,30 +49,31 @@ Legend of annotations:
 
 #### Users
 - Design user profiles 
+- Create a Sign in / Account button. Used to redirect to a sign in page or to access account information
 
 #### Organizations
 - Design structure of organization profiles
 - Design structure of organization management system
+- Create explore Organizations web page
+- Create organization landing web page
 
 #### Events
 - Design structure of event management system
+- Create explore events web page
+- Create events landing web page
 
+#### Home Page
+- :runner: Design the layout of the home page
+- Create a Slider on the homepage that links to useful resources and displays image
+    - Have the slider display redirects
+    - Have the slider display relevant images
 
 #### Notifications
 - Implement a feature that sends email notifications to users based on their subscribed organizations' activity.
 - Implement a feature that sends SMS notification to users based on their subscriptions
 
-#### Web Pages
-- Create a Sign in / Account button. Used to redirect to a sign in page or to access account information
+#### Navigation
 - Design and implement a Sidebar
 - Create a Footer. This should contain branding, contact information, and information about the application
 - Integrate a search bar & filters. Will be used to search for organizations, events, and users
 - Design and implement a navigation bar. The navigation bar should contain useful redirects, such as one to the homepage, organizations, events, and calendar
-- :runner: Design the layout of the home page
-- Create a Slider on the homepage that links to useful resources and displays image
-    - Have the slider display redirects
-    - Have the slider display relevant images
-- Explore Events page
-- Explore Organizations page
-- Organization landing page
-- Events landing page
