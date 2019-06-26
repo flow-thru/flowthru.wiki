@@ -65,8 +65,6 @@ Legend of annotations:
 #### Home Page
 - :runner: Design the layout of the home page
 - Create a Slider on the homepage that links to useful resources and displays image
-    - Have the slider display redirects
-    - Have the slider display relevant images
 
 #### Notifications
 - Implement a feature that sends email notifications to users based on their subscribed organizations' activity.
