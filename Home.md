@@ -1,1 +1,1 @@
-Welcome to the flowthru wiki! Please refer to the sidebar to learn about the management of flow and to assist developers in contributing to the codebase.
+Welcome to the flowthru wiki! Please refer to the sidebar to learn about the management of flowthru and to assist developers in contributing to the codebase.
