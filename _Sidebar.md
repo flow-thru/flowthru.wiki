@@ -1,6 +1,7 @@
 #### Overview
 * [What is flowthru?](https://github.com/flow-thru/flowthru/wiki/Overview)
 * [Toolchain](https://github.com/flow-thru/flowthru/wiki/Toolchain)
+* [Pipelines](https://github.com/flow-thru/flowthru/wiki/Pipelines)
 
 #### Project Management
 * [Roadmap](https://github.com/flow-thru/flowthru/wiki/Roadmap)
