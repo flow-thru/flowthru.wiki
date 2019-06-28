@@ -15,6 +15,7 @@ Legend of annotations:
 - Presentation that explains the purpose of the project and how students can get involved
 - Presentation that outlines the development process, specifically milestones
 - Presentation that outlines GitHub use for flowthru
+- Have slackbot present valuable information
 
 #### GitHub
 - Complete the initial state of the wiki
