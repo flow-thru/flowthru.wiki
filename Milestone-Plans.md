@@ -1,2 +1,2 @@
- ### 2019 June - August
-- [Milestone Plan](https://github.com/flow-thru/flow/issues/10)
+Milestones is a development practice we utilize to tackle issues on the Roadmap.
+- [Milestone Plans](https://github.com/flow-thru/flowthru/milestones)
