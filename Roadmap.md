@@ -27,13 +27,11 @@ Legend of annotations:
 - Create README.md for art repository
 - Create README.md for design repository
 
-#### Cloud
+#### DevOps
 - Create an AWS Elastic Beanstalk (EB) web application
     - :runner: Host the DockerFile for the client side of the application
     - Host the DockerFile for the client side of the application
 - Create AWS Relational Database Service (RDB) instance so the application can have persistent data storage
-
-#### DevOps
 - Create docker-compose.yml file for local development
 - :runner: Create DockerFile for front-end application
 - Create DockerFile for back-end application
