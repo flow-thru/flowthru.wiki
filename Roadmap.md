@@ -19,10 +19,7 @@ Legend of annotations:
 
 #### GitHub
 - :runner: Complete the initial state of the wiki
-- Complete the CODE_OF_CONDUCT.md file. This will guide developers by providing guidelines on what to do & not to do.
-- Complete CONTRIBUTING.md file. This will give potential developers a detailed explanation on how they can contribute to the codebase.
-- Create README.md for art repository
-- Create README.md for design repository
+- Complete .md files for the flowthru, art, and design repositories
 
 #### DevOps
 - :runner: Create an AWS Elastic Beanstalk (EB) web application
