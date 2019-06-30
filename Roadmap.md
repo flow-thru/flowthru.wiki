@@ -42,12 +42,10 @@ Legend of annotations:
    - Settle on a testing framework for front-end
    - Settle on a testing framework for back-end
 
-#### Persistence
-- Create an entity relationship design for the relational database
-- Create a relational model design for the relational database
-
 #### Users
-- Design user profiles 
+- Create an entity relationship design for a user relational database
+- Create a relational model design for a user relational database
+- Create a simple REST API to access Users
 - Create a Sign in / Account button. Used to redirect to a sign in page or to access account information
 
 #### Organizations
