@@ -22,6 +22,8 @@ In order to organize and to carry out development done in these categories, the 
 #### Security
 - Oversees development to ensure a secure and stable application
 
+Refer to the [Toolchain](https://github.com/flow-thru/flowthru/wiki/Toolchain) Wiki Page if you would like to see which technologies are being utilized for each category.
+
 If you would like to join one of these teams, please contact an administrator. Please note that it is not required for one to be in a team in order to contribute. Anyone who has read the [code of conduct](https://github.com/flow-thru/flowthru/blob/master/CODE_OF_CONDUCT.md) and the [contributing](https://github.com/flow-thru/flowthru/blob/master/CONTRIBUTING.md) page is allowed to contribute to the codebase. The formation of these teams is solely for organizational sake.
 
 ## Debugging and Running 
