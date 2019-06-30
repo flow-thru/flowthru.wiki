@@ -22,10 +22,10 @@ Legend of annotations:
 - Complete .md files for the flowthru, art, and design repositories
 
 #### DevOps
-- :runner: Create an AWS Elastic Beanstalk (EB) web application
+- Create an AWS Elastic Beanstalk (EB) web application
 - Create AWS Relational Database Service (RDB) instance so the application can have persistent data storage
 - Create docker-compose.yml file for local development
-- :runner: Create Docker environments (back-end/front-end)
+- Create Docker environments (back-end/front-end)
 - Implement Travis CI/CD pipelines
 - Design testing pipeline
 
