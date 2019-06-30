@@ -25,20 +25,12 @@ Legend of annotations:
 - Create README.md for design repository
 
 #### DevOps
-- Create an AWS Elastic Beanstalk (EB) web application
-    - :runner: Host the DockerFile for the client side of the application
-    - Host the DockerFile for the client side of the application
+- :runner: Create an AWS Elastic Beanstalk (EB) web application
 - Create AWS Relational Database Service (RDB) instance so the application can have persistent data storage
 - Create docker-compose.yml file for local development
-- :runner: Create DockerFile for front-end application
-- Create DockerFile for back-end application
-- Create DockerFile for persistent data store
-- Create Travis CI/CD pipelines
-    - Implement testing
-    - Implement deployment to AWS
+- :runner: Create Docker environments (back-end/front-end)
+- Implement Travis CI/CD pipelines
 - Design testing pipeline
-   - Settle on a testing framework for front-end
-   - Settle on a testing framework for back-end
 
 #### Users
 - Create an entity relationship design for a user relational database
