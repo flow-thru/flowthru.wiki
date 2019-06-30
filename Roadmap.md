@@ -33,9 +33,8 @@ Legend of annotations:
 - Design testing pipeline
 
 #### Users
-- Create an entity relationship design for a user relational database
-- Create a relational model design for a user relational database
-- Create a simple REST API to access Users
+- Design a user relational database
+- Create a simple REST API for users
 - Create a Sign in / Account button. Used to redirect to a sign in page or to access account information
 
 #### Organizations
