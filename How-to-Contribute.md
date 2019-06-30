@@ -33,38 +33,16 @@ If you want to understand how flowthru works or want to debug an issue, you'll w
 - [Git](https://git-scm.com/downloads)
 - [VS Code](https://code.visualstudio.com/download)
 - [Node.js](https://nodejs.org/en/)
+- [Go](https://golang.org/)
 - [Docker](https://docs.docker.com/)
 
-### Debug and Run Node Application
-Clone the repository by running the command `git clone https://github.com/flow-thru/flow.git`  
+Clone the repository by running the command `git clone https://github.com/flow-thru/flowthru.git`  
 
 Open the cloned repository in VS Code by clicking **File** > **Open...**  
 
 Create a new terminal by clicking **Terminal** > **New Terminal**
 
+### Front-end
 In the Terminal, run the command `npm install` to install all of the Node dependencies.  
 
-You can run the application in:
-- Development mode: `npm run dev`
-- Production mode: `npm run deploy`
-- Test mode: `npm run test`
-
-View the application by visiting `localhost:8080` in your browser
-
-### Debug and Run Complete Application
-Clone the repository by running the command `git clone https://github.com/flow-thru/flow.git`  
-
-Open the cloned repository in VS Code by clicking **File** > **Open...**  
-
-Create a new terminal by clicking **Terminal** > **New Terminal**
-
-In the Terminal, run the command `docker build -t flow-node .` to build the Docker image.  
-
-You can run the application in:
-- Development mode: `docker run -p 8080:8080 -v $(pwd):/home/node/usr/src/app flow-node npm run dev`
-- Production mode: `docker run -p 8080:8080 -v $(pwd):/home/node/usr/src/app flow-node npm run deploy`
-- Test mode: `docker run -p 8080:8080 -v $(pwd):/home/node/usr/src/app flow-node npm run test`  
-
-View the application by visiting `localhost:8080` in your browser
-
-### Modes
+### Full Stack
