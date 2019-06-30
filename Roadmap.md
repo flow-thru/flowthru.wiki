@@ -43,7 +43,7 @@ Legend of annotations:
    - Settle on a testing framework for front-end
    - Settle on a testing framework for back-end
 
-#### Persistent Data Storage
+#### Persistence
 - Create an entity relationship design for the relational database
 - Create a relational model design for the relational database
 
