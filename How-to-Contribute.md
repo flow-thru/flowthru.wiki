@@ -5,13 +5,14 @@ After cloning and building the milestone branch, check out the issues list. If y
 ## Teams
 Development performed on flowthru is split up into 3 different categories: front-end, back-end, and devOps. Upon developing for these categories, it is important to keep security in mind.
 
-In order to organize and to carry out development done in these categories, the flowthru GitHub organization has five teams to accomplish this:
+In order to organize and to carry out development done in these categories, the flowthru GitHub organization has four teams that manage and oversee development:
 
 #### Front-end
-- Develops the client side of the application
+- Manages the development of the client side of the application
+- Designs mockups and wireframes of the application
 
 #### Back-end
-- Develops the server side of the application
+- Manages the development of the server side of the application
 - Designs and configures relational and non-relational data store models 
 
 #### DevOps
@@ -20,9 +21,7 @@ In order to organize and to carry out development done in these categories, the 
 #### Security
 - Oversees development to ensure a secure and stable application
 
-Refer to the [Toolchain](https://github.com/flow-thru/flowthru/wiki/Toolchain) Wiki Page if you would like to see which technologies are being utilized for each category.
-
-If you would like to join one of these teams, please contact an administrator. Please note that it is not required for one to be in a team in order to contribute. Anyone who has read the [code of conduct](https://github.com/flow-thru/flowthru/blob/master/CODE_OF_CONDUCT.md) and the [contributing](https://github.com/flow-thru/flowthru/blob/master/CONTRIBUTING.md) page is allowed to contribute to the codebase. The formation of these teams is solely for organizational sake.
+If you would like to have a managing role, please contact an administrator so discussion regarding the qualifications can take place. Please note that it is not required for one to be in a team in order to contribute. Anyone who has read the [code of conduct](https://github.com/flow-thru/flowthru/blob/master/CODE_OF_CONDUCT.md) and the [contributing](https://github.com/flow-thru/flowthru/blob/master/CONTRIBUTING.md) page is allowed to contribute to the codebase. The formation of these teams is solely for organizational sake.
 
 ## Debugging and Running 
 If you want to understand how flowthru works or want to debug an issue, you'll want to get the source, run it, and make modifications locally. 
