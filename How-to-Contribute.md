@@ -2,8 +2,6 @@ There are many ways to contribute to the project: logging bugs, submitting pull 
 
 After cloning and building the milestone branch, check out the issues list. If you are contributing significant changes, please discuss with the assignee of the issue first before starting to work on the issue. Mention the issue number and link it when creating a pull request.
 
-## Development Pipeline
-
 ## Teams
 Development performed on flowthru is split up into 3 different categories: front-end, back-end, and devOps. Upon developing for these categories, it is important to keep security in mind.
 
