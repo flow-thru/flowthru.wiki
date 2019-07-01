@@ -28,3 +28,5 @@ Work is done in weekly segments:
     - Merge release branch to master
     - Update user documentation (if needed)
     - Create release
+
+## Development Pipeline
