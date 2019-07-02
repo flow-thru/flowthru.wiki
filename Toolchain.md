@@ -7,7 +7,7 @@ flowthru is built using Go, Javascript, and PostgreSQL. Below are useful resourc
 - [Fundamentals of Database Systems](https://www.amazon.com/Fundamentals-Database-Systems-Ramez-Elmasri/dp/0133970779)
 
 ## Front end
-- [You Don't Know JS](https://github.com/getify/You-Dont-Know-JS/)
+- [Eloquent JavaScript](https://eloquentjavascript.net/)
 - [Node.js](https://nodejs.org/en/docs/)
 - [NPM API](https://docs.npmjs.com/)
 - [React](https://reactjs.org/docs/getting-started.html)
