@@ -1,4 +1,4 @@
-There are many ways to contribute to the project: [logging bugs](https://github.com/flow-thru/flowthru/issues?q=is%3Aopen+is%3Aissue+label%3Abug), [submitting pull requests](https://github.com/flow-thru/flowthru/pulls), [reporting issues](https://github.com/flow-thru/flowthru/issues), and (creating suggestions)[https://github.com/flow-thru/flowthru/issues?q=is%3Aopen+is%3Aissue+label%3A%22feature+request%22}.
+There are many ways to contribute to the project: logging [bugs](https://github.com/flow-thru/flowthru/issues?q=is%3Aopen+is%3Aissue+label%3Abug), submitting [pull requests](https://github.com/flow-thru/flowthru/pulls), reporting [issues](https://github.com/flow-thru/flowthru/issues), and creating [suggestions](https://github.com/flow-thru/flowthru/issues?q=is%3Aopen+is%3Aissue+label%3A%22feature+request%22).
 
 After cloning and building the milestone branch, check out the current milestone plan and the milestone's issues list. If you are contributing significant changes, please discuss with the assignee of the issue first before starting to work on the issue. Mention the issue number and link it when creating a pull request.
 
