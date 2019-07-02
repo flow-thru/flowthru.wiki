@@ -6,4 +6,4 @@ We are actively present on two channels: Github issues and Slack. This page desc
 We don't want to use Github Issues for general 'how-to' questions. We will therefore redirect general 'how-to' questions to the [flowthru Slack](https://join.slack.com/t/flowthru/shared_invite/enQtNjYxMDM2Nzc5NDkzLTJiZTU0NGQ0ZTc0NjRjNDMxNDY4ODU0YzA4MTUwZTU5YmMyZTAyZmFiMjY4ZWFkNzI5MDYxMTUyMTY0Mjc3MTQ).
 
 ## Slack
-The [flowthru Slack](https://join.slack.com/t/flowthru/shared_invite/enQtNjYxMDM2Nzc5NDkzLTJiZTU0NGQ0ZTc0NjRjNDMxNDY4ODU0YzA4MTUwZTU5YmMyZTAyZmFiMjY4ZWFkNzI5MDYxMTUyMTY0Mjc3MTQ) is an open discussion area for contributors. It is used for announcements and to help one another. There are currently channels for back-end, front-end, devOps.
+The [flowthru Slack](https://join.slack.com/t/flowthru/shared_invite/enQtNjYxMDM2Nzc5NDkzLTJiZTU0NGQ0ZTc0NjRjNDMxNDY4ODU0YzA4MTUwZTU5YmMyZTAyZmFiMjY4ZWFkNzI5MDYxMTUyMTY0Mjc3MTQ) is an open discussion area for contributors. It is used for announcements and to help one another. Optional channels in the slack include #back-end, #front-end, and #devops.
