@@ -16,12 +16,12 @@ Features are considered done if:
 Work is done in weekly segments:
 
 - **Week 1**
-    - Create milestone branch and develop on milestone branch
     - Reduce debt introduced in the previous milestone
     - Address critical issues uncovered in the previous milestone
     - Plan the milestone
+    - Create milestone branch and develop on milestone branch
 - **Week 2, 3, ...**
-    - Work according to the plan
+    - Work according to the milestone plan
 - **Final Week**
     - Create [release branch](https://github.com/flow-thru/flow/wiki/Release-Process/)
     - Apply finishing touches to release branch
