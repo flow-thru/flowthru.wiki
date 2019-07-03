@@ -20,6 +20,13 @@ Create a new terminal by clicking **Terminal** > **New Terminal**
 
 ### Front-end
 In the Terminal, run the command `npm install` to install all of the Node dependencies.  
+todo - involves just node
+
+### Back-end
+todo - involves go, postman, docker
+
+### Full Stack
+todo - involves go, node, docker
 
 ## Teams
 Development performed on flowthru is split up into 3 different categories: front-end, back-end, and devOps. Upon developing for these categories, it is important to keep security in mind.
@@ -41,5 +48,3 @@ In order to organize and to carry out development done in these categories, the 
 - Oversees development to ensure a secure and stable application
 
 If you would like to have a managing role, please contact an administrator so discussion regarding the qualifications can take place. Please note that it is not required for one to be in a team in order to contribute. Anyone who has read the [code of conduct](https://github.com/flow-thru/flowthru/blob/master/CODE_OF_CONDUCT.md) and the [contributing](https://github.com/flow-thru/flowthru/blob/master/CONTRIBUTING.md) page is allowed to contribute to the codebase. The formation of these teams is solely for organizational sake.
-
-### Full Stack
