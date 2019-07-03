@@ -22,6 +22,9 @@ Work is done in weekly segments:
     - Create milestone branch and develop on milestone branch
 - **Week 2, 3, ...**
     - Work according to the milestone plan
+- **Final Week Preparation (week before)**
+    - Finalize features
+    - Perform security screening on all potential merges
 - **Final Week**
     - Create [release branch](https://github.com/flow-thru/flow/wiki/Release-Process/)
     - Apply finishing touches to release branch
@@ -30,3 +33,4 @@ Work is done in weekly segments:
     - Create release
 
 ## Development Pipeline
+todo
