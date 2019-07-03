@@ -5,8 +5,9 @@ Issues are classified into following labels. When creating an issue, one must en
 |---|---|
 |`milestone plan`| Outline of items from the roadmap that are being addressed.|
 |`feature` | Enhancement that is to be added to the project.|
-|`feature-request` | Request to change to to add new feature.|
+|`feature-request` | Request to change or to add new feature.|
 |`bug` | The implementation of a feature has a defect| 
+|`bug fix` | Implementation that fixes a defect| 
 |`done` | Feature or bug fix has been completed.|
 |`wont do` | Feature that will not be worked on.|
 |`duplicate` | This issue already exists.|
