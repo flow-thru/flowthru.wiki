@@ -56,4 +56,4 @@ If you would like to have a managing role, please contact an administrator so di
 Our workflow consists of a cycle of creating a milestone branch, developing, testing, and deploying. Please refer to the diagram below.  
   
   
-![](https://github.com/flow-thru/back-end-design/blob/master/workflows/flowthru_workflow.png)
+![](https://github.com/flow-thru/devops-design/blob/master/workflow/flowthru_workflow.png)
