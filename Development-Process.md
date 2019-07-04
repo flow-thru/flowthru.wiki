@@ -28,8 +28,7 @@ Work is done in weekly segments:
     - Create [release branch](https://github.com/flow-thru/flow/wiki/Release-Process/)
     - Apply finishing touches to release branch
     - Merge release branch to master
-    - Update user documentation (if needed)
-    - Create release
+    - Create release tag
 
 ## Teams
 Development performed on flowthru is split up into 3 different categories: front-end, back-end, and devOps. Upon developing for these categories, it is important to keep security in mind.
