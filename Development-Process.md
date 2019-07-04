@@ -23,8 +23,7 @@ Work is done in weekly segments:
 - **Week 2, 3, ...**
     - Work according to the milestone plan
 - **Final Week Preparation (week before)**
-    - Finalize features
-    - Perform security screening on all potential merges
+    - Start performing security screening on all potential merges
 - **Final Week**
     - Create [release branch](https://github.com/flow-thru/flow/wiki/Release-Process/)
     - Apply finishing touches to release branch
