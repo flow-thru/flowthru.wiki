@@ -32,4 +32,7 @@ Work is done in weekly segments:
     - Create release
 
 ## Workflow
-Our workflow consists of a cycle of creating a milestone branch, developing, testing, and deploying. Please refer to the diagram below.
+Our workflow consists of a cycle of creating a milestone branch, developing, testing, and deploying. Please refer to the diagram below.  
+  
+  
+![](https://github.com/flow-thru/back-end-design/blob/master/workflows/flowthru_workflow.png)
