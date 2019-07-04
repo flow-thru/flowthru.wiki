@@ -7,8 +7,8 @@
 * [Milestone Plans](https://github.com/flow-thru/flowthru/wiki/Milestone-Plans)
 * [Issue Tracking](https://github.com/flow-thru/flowthru/wiki/Issue-Tracking)
 * [Release Process](https://github.com/flow-thru/flowthru/wiki/Release-Process)
+* [Development Process](https://github.com/flow-thru/flowthru/wiki/Development-Process)
 
 #### Contributing
-* [Development Process](https://github.com/flow-thru/flowthru/wiki/Development-Process)
 * [How to Contribute](https://github.com/flow-thru/flowthru/wiki/How-to-Contribute)
 * [Feedback Channels](https://github.com/flow-thru/flowthru/wiki/Feedback-Channels)
