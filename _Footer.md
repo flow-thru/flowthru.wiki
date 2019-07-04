@@ -1,2 +1,2 @@
 ### Want to contribute to this wiki?
-[Fork it and submit a pull request](https://github.com/CSUF-ACM/flow)
+[Create a discussion on its issue thread](https://github.com/flow-thru/flowthru/issues/34)
