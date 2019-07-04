@@ -1,6 +1,10 @@
 There are many ways to contribute to the project: logging [bugs](https://github.com/flow-thru/flowthru/issues?q=is%3Aopen+is%3Aissue+label%3Abug), submitting [pull requests](https://github.com/flow-thru/flowthru/pulls), reporting [issues](https://github.com/flow-thru/flowthru/issues), and creating [suggestions](https://github.com/flow-thru/flowthru/issues?q=is%3Aopen+is%3Aissue+label%3A%22feature+request%22).
 
-After cloning and building the milestone branch, check out the current milestone plan and the milestone's issues list. If you are contributing significant changes, please discuss with the assignee of the issue first before starting to work on the issue. Mention the issue number and link it when creating a pull request.
+Before you contribute code, please read [CONTRIBUTE.md]() and Project Management section of the wiki. Once you have done so, check out the [list of issues](https://github.com/flow-thru/flowthru/issues) and fork the repository.
+
+After forking the repository, clone your fork and build the current milestone's branch (see below for instruction on getting the project running). If you plan on contributing significant changes, please discuss with the assignee of the issue first before starting to work on the issue. 
+
+Once you have committed and pushed your changes to your fork, submit a pull request. Mention the issue number and link it when creating a pull request.
 
 ## Debugging and Running 
 If you want to understand how flowthru works or want to debug an issue, you'll want to get the source, run it, and make modifications locally. 
@@ -10,7 +14,6 @@ If you want to understand how flowthru works or want to debug an issue, you'll w
 - [VS Code](https://code.visualstudio.com/download)
 - [Node.js](https://nodejs.org/en/)
 - [Go](https://golang.org/)
-- [Docker](https://docs.docker.com/)
 
 Clone the repository by running the command `git clone https://github.com/flow-thru/flowthru.git`  
 
@@ -24,6 +27,3 @@ todo - involves just node
 
 ### Back-end
 todo - involves go, postman, docker
-
-### Full Stack
-todo - involves go, node, docker
