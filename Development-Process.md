@@ -32,5 +32,5 @@ Work is done in weekly segments:
     - Update user documentation (if needed)
     - Create release
 
-## Development Pipeline
-todo
+## Workflow
+Our workflow consists of a cycle of creating a milestone branch, developing, testing, and deploying. Please refer to the diagram below.
