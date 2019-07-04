@@ -18,3 +18,10 @@ flowthru is built using Go, Javascript, and PostgreSQL. Below are useful resourc
 - [AWS IAM](https://aws.amazon.com/iam/)
 - [Travis CI](https://travis-ci.org/)
 - [Docker](https://www.docker.com/)
+
+## GitHub
+- [Issues](https://help.github.com/en/articles/about-issues)
+- [Milestones](https://help.github.com/en/articles/about-milestones)
+- [Forking](https://help.github.com/en/articles/fork-a-repo)
+- [Cloning](https://help.github.com/en/articles/cloning-a-repository)
+- [Pull Requests](https://help.github.com/en/articles/about-pull-requests)
