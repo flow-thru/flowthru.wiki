@@ -4,7 +4,7 @@ Before you contribute code, please read [CONTRIBUTE.md]() and Project Management
 
 After forking the repository, clone your fork and build the current milestone's branch (see below for instruction on getting the project running). If you plan on contributing significant changes, please discuss with the assignee of the issue first before starting to work on the issue. 
 
-Once you have committed and pushed your changes to your fork, submit a pull request. Mention the issue number and link it when creating a pull request.
+Once you have committed and pushed your changes to your fork, submit a pull request for a code review. Mention the issue number and link it when creating a pull request.
 
 ## Debugging and Running 
 If you want to understand how flowthru works or want to debug an issue, you'll want to get the source, run it, and make modifications locally. 
