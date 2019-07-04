@@ -1,4 +1,4 @@
-flowthru is built using Go, Javascript, and PostgreSQL. Below is a full list of the technologies currently in use
+flowthru is built using Go, Javascript, and PostgreSQL. Below is a list of the technologies currently in use
 
 ## Back end
 - [The Go Programming Language](https://www.gopl.io/)
