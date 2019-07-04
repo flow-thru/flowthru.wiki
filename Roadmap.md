@@ -12,10 +12,7 @@ Legend of annotations:
 # Fall 2019 Roadmap
 
 #### ACM Project Jam
-- Presentation that explains the purpose of the project and how students can get involved
-- Presentation that outlines the development process, specifically milestones
-- Presentation that outlines GitHub use for flowthru
-- Have slackbot present valuable information
+- Create presentations and configurations to help students get involved with the project
 
 #### GitHub
 - :runner: Complete the initial state of the wiki
@@ -24,30 +21,25 @@ Legend of annotations:
 #### DevOps
 - Create an AWS Elastic Beanstalk (EB) web application
 - Create AWS Relational Database Service (RDB) instance so the application can have persistent data storage
-- Create docker-compose.yml file for local development
-- Create Docker environments (back-end/front-end)
-- Implement Travis CI/CD pipelines
-- Design testing pipeline
+- Create DockerFiles for development and deployment
+- Create CI and CD pipelines
 
 #### Users
-- Design a user relational database
+- Design the user relational model
 - Create a simple REST API for users
-- Create a Sign in / Account button. Used to redirect to a sign in page or to access account information
 
 #### Organizations
-- Design structure of organization profiles
-- Design structure of organization management system
+- Design structure of organization relational model
 - Create explore Organizations web page
 - Create organization landing web page
 
 #### Events
-- Design structure of event management system
+- Design structure of event relational model
 - Create explore events web page
 - Create events landing web page
 
 #### Home Page
 - :runner: Design the layout of the home page
-- Create a Slider on the homepage that links to useful resources and displays image
 
 #### Notifications
 - Implement a feature that sends email notifications to users based on their subscribed organizations' activity.
