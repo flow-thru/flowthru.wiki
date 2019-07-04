@@ -1,4 +1,4 @@
-There are many ways to contribute to the project: logging [bugs](https://github.com/flow-thru/flowthru/issues?q=is%3Aopen+is%3Aissue+label%3Abug), submitting [pull requests](https://github.com/flow-thru/flowthru/pulls), reporting [issues](https://github.com/flow-thru/flowthru/issues), and creating [suggestions](https://github.com/flow-thru/flowthru/issues?q=is%3Aopen+is%3Aissue+label%3A%22feature+request%22).
+There are many ways to contribute to the project: logging [bugs](https://github.com/flow-thru/flowthru/issues?q=is%3Aopen+is%3Aissue+label%3Abug), submitting [pull requests](https://github.com/flow-thru/flowthru/pulls), reporting [issues](https://github.com/flow-thru/flowthru/issues), and creating [suggestions](https://github.com/flow-thru/flowthru/issues/new?assignees=&labels=&template=feature_request.md&title=).
 
 Before you contribute code, please read [CONTRIBUTING.md](https://github.com/flow-thru/flowthru/blob/master/CONTRIBUTING.md) and Project Management section of the wiki. Once you have done so, check out the [list of issues](https://github.com/flow-thru/flowthru/issues) and fork the repository.
 
