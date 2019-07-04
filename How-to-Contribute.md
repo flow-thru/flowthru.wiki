@@ -26,4 +26,7 @@ In the Terminal, run the command `npm install` to install all of the Node depend
 todo - involves just node
 
 ### Back-end
-todo - involves go, postman, docker
+todo - involves go, postman
+
+### Full Stack
+todo - involves docker
