@@ -6,27 +6,24 @@ After forking the repository, clone your fork and build the current milestone's 
 
 Once you have committed and pushed your changes to your fork, submit a pull request for a code review. Mention the issue number and link it when creating a pull request.
 
-## Debugging and Running 
+## Running the Application
+
 If you want to understand how flowthru works or want to debug an issue, you'll want to get the source, run it, and make modifications locally. 
 
 ### Dependencies 
 - [Git](https://git-scm.com/downloads)
 - [VS Code](https://code.visualstudio.com/download)
+- [Docker](https://www.docker.com/)
 - [Node.js](https://nodejs.org/en/)
 - [Go](https://golang.org/)
 
+### Set Up
 Clone the repository by running the command `git clone https://github.com/flow-thru/flowthru.git`  
 
 Open the cloned repository in VS Code by clicking **File** > **Open...**  
 
-Create a new terminal by clicking **Terminal** > **New Terminal**
+Create a new terminal by clicking **Terminal** > **New Terminal**  
 
-### Front-end
 In the Terminal, run the command `npm install` to install all of the Node dependencies.  
-todo - involves just node
 
-### Back-end
-todo - involves go, postman
-
-### Full Stack
-todo - involves docker
+...
