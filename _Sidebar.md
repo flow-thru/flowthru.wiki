@@ -5,7 +5,7 @@
 #### Project Management
 * [Development Process](https://github.com/flow-thru/flowthru/wiki/Development-Process)
 * [Roadmap](https://github.com/flow-thru/flowthru/wiki/Roadmap)
-* [Milestone Plans](https://github.com/flow-thru/flowthru/wiki/Milestone-Plans)
+* [Milestones](https://github.com/flow-thru/flowthru/wiki/Milestones)
 * [Issue Tracking](https://github.com/flow-thru/flowthru/wiki/Issue-Tracking)
 * [Release Process](https://github.com/flow-thru/flowthru/wiki/Release-Process)
 
