@@ -27,3 +27,6 @@ Create a new terminal by clicking **Terminal** > **New Terminal**
 In the Terminal, run the command `npm install` to install all of the Node dependencies.  
 
 ...
+
+### Running
+...
