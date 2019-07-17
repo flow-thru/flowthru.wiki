@@ -12,16 +12,15 @@ Legend of annotations:
 # Fall 2019 Roadmap
 
 #### ACM Project Jam
-- Create presentations and configurations to help students get involved with the project
+- :runner: Create presentations and configurations to help students get involved with the project
 
 #### GitHub
-- :runner: Complete the initial state of the wiki
-- Complete .md files for the flowthru, art, and design repositories
+- ✔️ Complete the initial state of the wiki
+- Complete .md files for the flowthru and design repositories
 
 #### DevOps
-- Create an AWS Elastic Beanstalk (EB) web application
-- Create AWS Relational Database Service (RDB) instance so the application can have persistent data storage
-- Create DockerFiles for development and deployment
+- :runner: Create an AWS environment to host the applications
+- :runner: Create DockerFiles for development and deployment
 - :runner: Create CI and CD pipelines
 
 #### Users
