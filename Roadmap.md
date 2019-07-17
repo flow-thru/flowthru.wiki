@@ -22,11 +22,11 @@ Legend of annotations:
 - Create an AWS Elastic Beanstalk (EB) web application
 - Create AWS Relational Database Service (RDB) instance so the application can have persistent data storage
 - Create DockerFiles for development and deployment
-- Create CI and CD pipelines
+- :runner: Create CI and CD pipelines
 
 #### Users
-- Design the user relational model
-- Create a simple REST API for users
+- :runner: Design the user relational model
+- :runner: Create a simple REST API for users
 
 #### Organizations
 - Design structure of organization relational model
