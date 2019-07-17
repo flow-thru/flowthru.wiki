@@ -1,4 +1,4 @@
-![flowthru](https://github.com/flow-thru/art/blob/master/banners/png/flowthru_plain.png)
+![flowthru](https://github.com/flow-thru/front-end-design/blob/master/art/banners/png/flowthru_plain.png)
 
 flowthru is an open source application that aims to help organize events in a more streamlined manner. In order to accomplish this, flowthru extracts the necessary information from users' Google Calendars to automatically create, manage, and promote their events. 
 
