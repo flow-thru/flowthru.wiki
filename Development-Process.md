@@ -51,7 +51,7 @@ In order to organize and to carry out development done in these categories, the 
 If you would like to have a maintainer role, please contact an administrator so discussion regarding the qualifications can take place. Please note that it is not required for one to be in a team in order to contribute. Anyone who has read the [code of conduct](https://github.com/flow-thru/flowthru/blob/master/CODE_OF_CONDUCT.md) and the [contributing](https://github.com/flow-thru/flowthru/blob/master/CONTRIBUTING.md) page is allowed to contribute to the codebase. The formation of these teams is solely for organizational sake.
 
 ## Workflow
-Our workflow consists of a cycle of creating a milestone branch, developing, testing, and deploying. Please refer to the diagram below.  
+Our workflow consists of a cycle of starting a milestone, developing, testing, and deploying. Please refer to the diagram below.  
   
   
 ![](https://github.com/flow-thru/devops-design/blob/master/workflow/flowthru_workflow.png)
