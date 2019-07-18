@@ -32,7 +32,7 @@ Work is done in weekly segments:
 ## Teams
 Development performed on flowthru is split up into 3 different categories: front-end, back-end, and devOps. Upon developing for these categories, it is important to keep security in mind.
 
-In order to organize and to carry out development done in these categories, the flowthru GitHub organization has four teams that manage and oversee development:
+In order to organize and to carry out development done in these categories, [the flowthru GitHub organization has four teams that manage and oversee development](https://github.com/orgs/flow-thru/teams):
 
 #### Front-end
 - Manages the client side development of the application
