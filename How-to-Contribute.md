@@ -17,7 +17,7 @@ If you want to understand how flowthru works or want to debug an issue, you'll w
 - [Node.js](https://nodejs.org/en/)
 - [Go](https://golang.org/)
 
-### Set Up
+### Front End
 Clone the repository by running the command `git clone https://github.com/flow-thru/flowthru.git`  
 
 Open the cloned repository in VS Code by clicking **File** > **Open...**  
@@ -28,5 +28,5 @@ In the Terminal, run the command `npm install` to install all of the Node depend
 
 ...
 
-### Running
+### Back End
 ...
