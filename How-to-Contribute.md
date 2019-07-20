@@ -19,7 +19,14 @@ Clone the repository by running the command `git clone https://github.com/flow-t
 
 Open the cloned repository in VS Code by clicking **File** > **Open...**  
 
-#### Front End
+### Back End
+Create a new terminal by clicking **Terminal** > **New Terminal**
+
+In the Terminal, run `cd server` to change to the server directory.
+
+Start the server application with the command `go run main.go`
+
+### Front End
 Create a new terminal by clicking **Terminal** > **New Terminal**
 
 In the Terminal, run `cd client` to change to the client directory.
@@ -27,10 +34,3 @@ In the Terminal, run `cd client` to change to the client directory.
 Run the command `npm install` to install all of the Node dependencies.  
 
 Start the client application with the command `npm start`.
-
-#### Back End
-Create a new terminal by clicking **Terminal** > **New Terminal**
-
-In the Terminal, run `cd server` to change to the server directory.
-
-Start the server application with the command `go run main.go`
