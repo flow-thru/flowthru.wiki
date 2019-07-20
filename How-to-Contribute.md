@@ -29,4 +29,6 @@ In the Terminal, run the command `npm install` to install all of the Node depend
 ...
 
 ### Back End
+go mod init server  
+go run main.go
 ...
