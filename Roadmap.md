@@ -20,12 +20,12 @@ Legend of annotations:
 
 #### DevOps
 - :runner: Create an AWS environment to host the applications
-- :runner: Create DockerFiles for development and deployment
+- ✔️ Create DockerFiles for development and deployment
 - :runner: Create CI and CD pipelines
 
 #### Users
 - :runner: Design the user relational model
-- :runner: Create a simple REST API for users
+- ✔️ Create a simple REST API for users
 
 #### Organizations
 - Design structure of organization relational model
