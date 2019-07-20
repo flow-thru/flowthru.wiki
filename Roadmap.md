@@ -38,7 +38,7 @@ Legend of annotations:
 - Create events landing web page
 
 #### Home Page
-- :runner: Design the layout of the home page
+- Design the layout of the home page
 
 #### Notifications
 - Implement a feature that sends email notifications to users based on their subscribed organizations' activity.
