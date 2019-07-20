@@ -25,7 +25,7 @@ Legend of annotations:
 
 #### Users
 - :runner: Design the user relational model
-- ✔️ Create a simple REST API for users
+- ✔️ Create a simple backend API
 
 #### Organizations
 - Design structure of organization relational model
