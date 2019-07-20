@@ -13,7 +13,6 @@ If you want to understand how flowthru works or want to debug an issue, you'll w
 ### Dependencies 
 - [Git](https://git-scm.com/downloads)
 - [VS Code](https://code.visualstudio.com/download)
-- [Docker](https://www.docker.com/)
 - [Node.js](https://nodejs.org/en/)
 - [Go](https://golang.org/)
 
