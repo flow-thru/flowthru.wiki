@@ -14,9 +14,18 @@ If you want to understand how flowthru works or want to debug an issue, you'll w
 - [Node.js](https://nodejs.org/en/)
 - [Go](https://golang.org/)
 
-## Running the Application
-Clone the repository by running the command `git clone https://github.com/flow-thru/flowthru.git`  
+## Setting Up Your Git Repository
+First, [fork the flowthru repository](https://github.com/flow-thru/flowthru/fork)
 
+Clone your forked repository by running the command `git clone https://github.com/<USER_NAME>/flowthru.git` 
+
+Configure your git repository to have access to the official repository by running `git remote add official https://github.com/flow-thru/flowthru.git`
+
+If you ever need to sync your forked repository with the official repository, run the commands:
+  1. `git fetch official`
+  2. `git merge official/master`
+
+## Running the Application
 Open the cloned repository in VS Code by clicking **File** > **Open...**  
 
 ### Back End
