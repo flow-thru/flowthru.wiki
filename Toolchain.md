@@ -1,12 +1,11 @@
 flowthru is built using Go, Javascript, and PostgreSQL. Below is a list of the technologies currently in use.
 
 ## Back end
-- [The Go Programming Language](https://www.gopl.io/)
+- [Go](https://golang.org/)
 - [PostgreSQL API](https://www.postgresql.org/docs/)
 - [Fundamentals of Database Systems](https://www.amazon.com/Fundamentals-Database-Systems-Ramez-Elmasri/dp/0133970779)
 
 ## Front end
-- [Eloquent JavaScript](https://eloquentjavascript.net/)
 - [Node.js](https://nodejs.org/en/docs/)
 - [NPM API](https://docs.npmjs.com/)
 - [React](https://reactjs.org/docs/getting-started.html)
