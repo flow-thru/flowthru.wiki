@@ -37,6 +37,8 @@ In the Terminal, run `cd server` to change to the server directory.
 
 Start the server application with the command `go run main.go`
 
+The server application will be running on http://localhost:3000
+
 ### Front End
 Create a new terminal by clicking **Terminal** > **New Terminal**
 
@@ -44,4 +46,6 @@ In the Terminal, run `cd client` to change to the client directory.
 
 Run the command `npm install` to install all of the Node dependencies.  
 
-Start the client application with the command `npm start`.
+Start the client application with the command `npm start`.  
+
+The client application will be running on http://localhost:8080
