@@ -8,7 +8,7 @@ Once you have applied changes to your fork, submit a pull request for a code rev
 
 If you want to understand how flowthru works or want to debug an issue, you'll want to get the source, run it, and make modifications locally. 
 
-### Dependencies 
+## Dependencies 
 - [Git](https://git-scm.com/downloads)
 - [VS Code](https://code.visualstudio.com/download)
 - [Node.js](https://nodejs.org/en/)
