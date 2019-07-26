@@ -6,15 +6,16 @@ Once you have read through the links mentioned above, check out the [list of iss
 
 Once you have applied changes to your fork, submit a pull request for a code review. Mention the issue number and link it when creating a pull request.
 
+## Steps to Contribute Code
 If you want to understand how flowthru works or want to debug an issue, you'll want to get the source, run it, and make modifications locally. 
 
-## Dependencies 
+### Dependencies 
 - [Git](https://git-scm.com/downloads)
 - [VS Code](https://code.visualstudio.com/download)
 - [Node.js](https://nodejs.org/en/)
 - [Go](https://golang.org/)
 
-## Setting Up Your Git Repository
+### Setting Up Your Git Repository
 First, [fork the flowthru repository](https://github.com/flow-thru/flowthru/fork)
 
 Clone your forked repository by running the command:  
@@ -27,10 +28,10 @@ If you ever need to sync your forked repository with the official repository, ru
   1. `git fetch official`
   2. `git merge official/master`
 
-## Running the Application
+### Running the Application
 Open the cloned repository in VS Code by clicking **File** > **Open...**  
 
-### Back End
+#### Back End
 Create a new terminal by clicking **Terminal** > **New Terminal**
 
 In the Terminal, run `cd server` to change to the server directory.
@@ -39,7 +40,7 @@ Start the server application with the command `go run main.go`
 
 The server application will be running on http://localhost:3000
 
-### Front End
+#### Front End
 Create a new terminal by clicking **Terminal** > **New Terminal**
 
 In the Terminal, run `cd client` to change to the client directory.
