@@ -27,7 +27,7 @@ Legend of annotations:
 - :runner: Design an initial database architecture for users
 - :runner: Create a simple backend
 
-### Client
+#### Client
 - Create explore Organizations web page
 - Create explore events web page
 - Create events landing web page
