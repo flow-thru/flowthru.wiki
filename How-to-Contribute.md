@@ -49,4 +49,4 @@ Run the command `npm install` to install all of the Node dependencies.
 
 Start the client application with the command `npm start`.  
 
-The client application will be running on http://localhost:8080
+The client application will be running on http://localhost:5000
