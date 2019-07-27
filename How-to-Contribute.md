@@ -2,12 +2,10 @@ There are many ways to contribute to the project: logging [bugs](https://github.
 
 Before you contribute code, please read through [GitHub's Guide on Open Source contributions](https://opensource.guide/how-to-contribute/), flowthru's [CONTRIBUTING.md](https://github.com/flow-thru/flowthru/blob/master/CONTRIBUTING.md), and the Project Management section of the wiki. 
 
-Once you have read through the links mentioned above, check out the [list of issues](https://github.com/flow-thru/flowthru/issues) and fork the repository to address an issue (see below for instruction on getting the project running). If you plan on contributing significant changes, please discuss with the assignee of the issue first before starting to work on the issue. 
-
-Once you have applied changes to your fork, submit a pull request for a code review. Mention the issue number and link it when creating a pull request.
+Once you have read through the links mentioned above, check out the [list of issues](https://github.com/flow-thru/flowthru/issues) and fork the repository to address an issue (see below for instructions on getting the project running). 
 
 ## Steps to Contribute Code
-If you want to understand how flowthru works or want to debug an issue, you'll want to get the source, run it, and make modifications locally. 
+If you want to understand how flowthru works or want to debug an issue, you'll want to get the source, run it, and make modifications. 
 
 ### Dependencies 
 - [Git](https://git-scm.com/downloads)
@@ -16,7 +14,7 @@ If you want to understand how flowthru works or want to debug an issue, you'll w
 - [Go](https://golang.org/)
 
 ### Setting Up Your Git Repository
-First, [fork the flowthru repository](https://github.com/flow-thru/flowthru/fork)
+First, [fork](https://help.github.com/en/articles/fork-a-repo) the flowthru repository. You can fork using [this link](https://github.com/flow-thru/flowthru/fork). 
 
 Clone your forked repository by running the command:  
 `git clone https://github.com/<USER_NAME>/flowthru.git` 
@@ -28,10 +26,15 @@ If you ever need to sync your forked repository with the official repository, ru
   1. `git fetch official`
   2. `git merge official/master`
 
-### Running the Application
+You are now set to make changes to the codebase. If you plan on contributing significant changes, please discuss with the assignee of the issue first before starting to work on the issue. 
+
+### Submitting Your Changes
+Once you have applied changes to your fork, submit a pull request for a code review. Mention the issue number and link it when creating a pull request.
+
+## Running the Application
 Open the cloned repository in VS Code by clicking **File** > **Open...**  
 
-#### Back End
+### Back End
 Create a new terminal by clicking **Terminal** > **New Terminal**
 
 In the Terminal, run `cd server` to change to the server directory.
@@ -40,7 +43,7 @@ Start the server application with the command `go run main.go`
 
 The server application will be running on http://localhost:3000
 
-#### Front End
+### Front End
 Create a new terminal by clicking **Terminal** > **New Terminal**
 
 In the Terminal, run `cd client` to change to the client directory.
