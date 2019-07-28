@@ -13,8 +13,6 @@ flowthru is built using Go, Javascript, and PostgreSQL. Below is a list of the t
 - [AWS Elastic Beanstalk](https://aws.amazon.com/elasticbeanstalk/)
 - [AWS Relational Database Service](https://aws.amazon.com/rds/)
 - [AWS EC2](https://aws.amazon.com/ec2/)
-- [AWS Route 53](https://aws.amazon.com/route53/)
-- [AWS Certificate Manager](https://aws.amazon.com/certificate-manager/)
 - [AWS IAM](https://aws.amazon.com/iam/)
 - [Travis CI](https://travis-ci.org/)
 - [Docker](https://www.docker.com/)
