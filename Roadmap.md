@@ -20,7 +20,7 @@ Legend of annotations:
 
 #### DevOps
 - :runner: Create an AWS environment to host the applications
-- :runner Create DockerFiles for development and deployment
+- :runner: Create DockerFiles for development and deployment
 - :runner: Create CI and CD pipelines
 
 #### Server
