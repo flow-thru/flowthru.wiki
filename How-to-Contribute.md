@@ -4,7 +4,7 @@ Before you contribute code, please read through [GitHub's Guide on Open Source c
 
 Once you have read through the links mentioned above, check out the [list of issues](https://github.com/flow-thru/flowthru/issues) and fork the repository to address an issue (see below for instructions on getting the project running). 
 
-## Steps to Contribute Code
+## Contributing Code
 If you want to understand how flowthru works or want to debug an issue, you'll want to get the source, run it, and make modifications. 
 
 ### Dependencies 
