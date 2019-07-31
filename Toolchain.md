@@ -11,8 +11,9 @@ flowthru is built using Go, Javascript, and PostgreSQL. Below is a list of the t
 
 ## DevOps
 - [AWS Elastic Beanstalk](https://aws.amazon.com/elasticbeanstalk/)
-- [AWS Relational Database Service](https://aws.amazon.com/rds/)
 - [AWS EC2](https://aws.amazon.com/ec2/)
+- [AWS Relational Database Service](https://aws.amazon.com/rds/)
+- [AWS Virtual Private Cloud](https://aws.amazon.com/vpc/)
 - [AWS IAM](https://aws.amazon.com/iam/)
 - [Travis CI](https://travis-ci.org/)
 - [Docker](https://www.docker.com/)
