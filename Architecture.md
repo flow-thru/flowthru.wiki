@@ -1,4 +1,4 @@
-flowthru follows the format of a [multilayer architecture](https://en.wikipedia.org/wiki/Multitier_architecture). Specifically, it consists of:
+flowthru follows the structure of a [multilayer architecture](https://en.wikipedia.org/wiki/Multitier_architecture). Specifically, it consists of:
 - Presentation Layer
 - Service Layer
 - Business Logic Layer
@@ -6,6 +6,7 @@ flowthru follows the format of a [multilayer architecture](https://en.wikipedia.
 
 ![](https://github.com/flow-thru/devops-design/blob/master/architecture/app.png)
 
-The presentation layer serves the purpose of 
+#### Presentation Layer
+The presentation layer serves the purpose of providing the client's browser with the webpage and information delivered form the service layer. This information can include upcoming events, organization information, etc.
 
-it can be found in the [`client`]() directory of the application
+It utilizes React and the source code can be found in the [`client`](https://github.com/flow-thru/flowthru/tree/master/client) directory of the application.
