@@ -33,4 +33,4 @@ Work is done in weekly segments:
 Our workflow consists of a cycle of starting a milestone, developing, testing, and deploying. Please refer to the diagram below.  
   
   
-![](https://github.com/flow-thru/devops-design/blob/master/workflow/flowthru_workflow.png)
+![](https://github.com/flow-thru/devops-design/blob/master/workflow/workflow.png)
