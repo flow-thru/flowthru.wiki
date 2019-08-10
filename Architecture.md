@@ -7,7 +7,7 @@ flowthru follows the structure of a [multilayer architecture](https://en.wikiped
 
 ![](https://github.com/flow-thru/devops-design/blob/master/architecture/app.png)
 
-#### Presentation Layer
+### Presentation Layer
 The presentation layer serves the purpose of providing the client's browser with the webpage and information. This information can include upcoming events, organization information, etc. and is obtained via the service layer
 
 It utilizes React and the source code can be found in the [`client`](https://github.com/flow-thru/flowthru/tree/master/client) directory of the application.
