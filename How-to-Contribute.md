@@ -18,7 +18,8 @@ If you want to understand how flowthru works or want to debug an issue, you'll w
 First, [fork](https://help.github.com/en/articles/fork-a-repo) the flowthru repository. You can fork using [this link](https://github.com/flow-thru/flowthru/fork). 
 
 Clone your forked repository by running the command:  
-`git clone https://github.com/<USER_NAME>/flowthru.git` 
+`git clone https://github.com/<USER_NAME>/flowthru.git`   
+where <USER_NAME> is replaced with your GitHub username
 
 Configure your git repository to have access to the official repository by running:  
 `git remote add official https://github.com/flow-thru/flowthru.git`
