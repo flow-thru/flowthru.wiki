@@ -22,11 +22,12 @@ Clone your forked repository by running the command:
 where <USER_NAME> is replaced with your GitHub username
 
 Configure your git repository to have access to the official repository by running:  
-`git remote add official https://github.com/flow-thru/flowthru.git`
+`git remote add upstream https://github.com/flow-thru/flowthru.git`
+In this command we created an alias, named 'upstream', to the official repository. 
 
 If you ever need to sync your forked repository with the official repository, run the commands:
-  1. `git fetch official`
-  2. `git merge official/master`
+  1. `git fetch upstream` (checks to see if anything from the official repository has changed)
+  2. `git merge upstream/master` (merges those changes, if any)
 
 You are now set to make changes to the codebase. If you plan on contributing significant changes, please discuss with the assignee of the issue first before starting to work on the issue. 
 
