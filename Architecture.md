@@ -15,12 +15,17 @@ It utilizes React and the source code can be found in the [`client`](https://git
 ### Service Layer
 The service layer is what allows the exchange of information between the presentation layer and the business logic layer. It consists of [API endpoints](https://en.wikipedia.org/wiki/Web_API#Endpoints) that the presentation layer can send requests to in order to obtain information. 
 
-The service layer is built using [Gorilla Mux](http://www.gorillatoolkit.org/pkg/mux) and can be found in the [app.go](https://github.com/flow-thru/flowthru/blob/master/server/actions/app.go) of the [server](https://github.com/flow-thru/flowthru/tree/master/server) directory
+The service layer is built using [Gorilla Mux](http://www.gorillatoolkit.org/pkg/mux) and can be found in the [app.go](https://github.com/flow-thru/flowthru/blob/master/server/actions/app.go) of the [server](https://github.com/flow-thru/flowthru/tree/master/server) directory.
 
 ### Business Logic Layer
-The business logic layer formats the data that the service layer will be delivering the the presentation layer. 
+The business logic layer executes algorithms on data in order to ultimately provide the presentation layer with the correctly formatted data. It obtains its data from the data access layer.
+
+The business logic layer can be found in the [actions](https://github.com/flow-thru/flowthru/tree/master/server/actions) folder of the [server](https://github.com/flow-thru/flowthru/tree/master/server) directory.
 
 ### Data Access Layer
+The data access layer communicates with the database via SQL statements in order to obtain necessary data to fulfill a request. It further formats the data into structs so it can easily be handled by the business logic layer.
+
+It utilizes [SQLX](https://github.com/jmoiron/sqlx) in order to execute SQL statements on the database. It can be found under the [models](https://github.com/flow-thru/flowthru/tree/master/server/models) folder of the [server](https://github.com/flow-thru/flowthru/tree/master/server) directory.
 
 ## Layers in Action Example
 Let's use the simple example where a button is clicked and the user is expected to see a list of events where their applied filters are taken into account. The layers work as follows:
