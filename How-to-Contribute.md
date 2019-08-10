@@ -31,7 +31,15 @@ If you ever need to sync your forked repository with the official repository, ru
 You are now set to make changes to the codebase. If you plan on contributing significant changes, please discuss with the assignee of the issue first before starting to work on the issue. 
 
 ### Submitting Your Changes
-Once you have applied changes to your fork, submit a pull request for a code review. Mention the issue number and link it when creating a pull request.
+Once you have applied changes locally, you'll have to push your changes to your fork and submit a pull request for a code review. Mention the issue number and link it when creating a pull request.
+
+To push your changes to your fork, first you'll have to  
+
+Once you have your local changes synced up with your remote fork, now you have to submit a pull request.
+
+Now that you're pull request is open, we'll review it, apply any changes if needed, and merge it to master.
+
+If you are having difficulties, please read through [GitHub's workflow tutorial](https://help.github.com/en/articles/git-workflows) to gain a better understanding.
 
 ## Running the Application
 Open the cloned repository in VS Code by clicking **File** > **Open...**  
