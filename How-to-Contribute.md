@@ -34,11 +34,27 @@ You are now set to make changes to the codebase. If you plan on contributing sig
 ### Submitting Your Changes
 Once you have applied changes locally, you'll have to push your changes to your fork and submit a pull request for a code review. Mention the issue number and link it when creating a pull request.
 
-To push your changes to your fork, first you'll have to  
+**1. To push your changes to your fork, first you'll have to ensure you have you changes committed locally.**  
 
-Once you have your local changes synced up with your remote fork, now you have to submit a pull request.
+You can do this by first staging the file(s) you made changes using the command `git add <FILE_NAME>`.  
 
-Now that you're pull request is open, we'll review it, apply any changes if needed, and merge it to master.
+Next you'll want to commit your staged changes. Do this by running the command `git commit -m "replace this with a brief description of the changes that were made"`.  
+
+Finally, you can push (sync) your local changes with your remote fork by running `git push origin master`.
+
+**2. Once you have your local changes synced up with your remote fork, now you have to submit a pull request.**  
+
+You can submit a pull request by navigating to your forked repository on your browser and clicking the `Pull request` button
+<img src="https://i.imgur.com/y5sS2YN.png" alt="alt text" width="400">  
+
+You then are greeted with a page that allows you to create the pull request. Ensure that the base repository is `flow-thru/flowthru` and its base is `master`. Additionally ensure that the head repository is your fork and the compare is the branch you made changes on.   
+<img src="https://i.imgur.com/YZRG5FI.png" alt="alt text" width="600">  
+
+Once you are done, click `Create pull request` and fill the description box with any necessary information.
+
+
+**3. Now that you're pull request is open, we'll review it, apply any changes if needed, and merge it to master.**  
+You can track progress of you pull request any time by visiting [flowthru's pull request section](https://github.com/flow-thru/flowthru/pulls)
 
 If you are having difficulties, please read through [GitHub's workflow tutorial](https://help.github.com/en/articles/git-workflows) to gain a better understanding.
 
