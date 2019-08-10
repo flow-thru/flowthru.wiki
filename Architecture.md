@@ -29,5 +29,5 @@ Let's use the simple example where a button is clicked and the user is expected 
 3. Since the `/get_events` endpoint is mapped to `get_filtered_events()`, the `get_filtered_events()` function in the business logic layer is executed upon the presentation layer's request. This function will first obtain event data  by calling a function named `get_events()` from the data access layer.
 4. The `get_events()` function will connect to the database, collect event data using SQL statements, format the event data into a data structure, and return said data structure to `generate_events()`
 5. The `get_filtered_events()` function will then continue executing and filter through the data obtained from the data access layer. This can include sorting the events so that the most relevant events are first, removing events that have already passed, etc.
-6. The `get_filtered_events()` then returns the filtered events is then returned to the service layer from the `get_filtered_events()` function. The service layer then serves the request made by the presentation layer by providing the events
-7. Once the events are obtained by the presentation layer, the events are rendered on the page
+6. `get_filtered_events()` then returns the filtered events to the service layer. The service layer then serves the request made by the presentation layer by providing the events
+7. Once the events are obtained by the presentation layer, the presentation layer will be in charge of rendering the events on the page in a nice format
