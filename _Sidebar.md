@@ -4,6 +4,7 @@
 * [Architecture](https://github.com/flow-thru/flowthru/wiki/Architecture)
 
 #### Project Management
+* [Design Specification](https://github.com/flow-thru/flowthru/wiki/Design-Specification)
 * [Development Process](https://github.com/flow-thru/flowthru/wiki/Development-Process)
 * [Roadmap](https://github.com/flow-thru/flowthru/wiki/Roadmap)
 * [Milestones](https://github.com/flow-thru/flowthru/wiki/Milestones)
