@@ -44,11 +44,11 @@ Finally, you can push (sync) your local changes with your remote fork by running
 
 You can submit a pull request by navigating to your forked repository on your browser and clicking the `Pull request` button  
   
-<img src="https://i.imgur.com/y5sS2YN.png" alt="alt text" width="400">   
+<img src="https://github.com/flow-thru/devops-design/blob/master/instructions/pull_request_button.png" alt="alt text" width="400">   
   
 You then are greeted with a page that allows you to create the pull request. Ensure that the base repository is `flow-thru/flowthru` and its base is `master`. Additionally ensure that the head repository is your fork and the compare is the branch you made changes on.   
   
-<img src="https://i.imgur.com/YZRG5FI.png" alt="alt text" width="600">  
+<img src="https://github.com/flow-thru/devops-design/blob/master/instructions/create_pull_request.png" alt="alt text" width="600">  
   
 Once you are done, click `Create pull request` and fill the description box with any necessary information.
 
