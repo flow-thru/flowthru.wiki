@@ -25,7 +25,7 @@ The business logic layer can be found in the [`server/actions`](https://github.c
 ### Data Access Layer
 The data access layer communicates with the database via SQL statements in order to obtain necessary data to fulfill a request. It further formats the data into structs so it can easily be handled by the business logic layer.
 
-It utilizes [SQLX](https://github.com/jmoiron/sqlx) in order to execute SQL statements on the database. It can be found under the [`server/models`](https://github.com/flow-thru/flowthru/tree/master/server/models) directory.
+It utilizes [sqlx](https://github.com/jmoiron/sqlx) in order to execute SQL statements on the database. It can be found under the [`server/models`](https://github.com/flow-thru/flowthru/tree/master/server/models) directory.
 
 ## Layers in Action Example
 Let's use the simple example where a button is clicked and the user is expected to see a list of events where their applied filters are taken into account. The layers work as follows:
