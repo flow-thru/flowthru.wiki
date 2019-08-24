@@ -9,15 +9,6 @@ flowthru is built using Go, Javascript, and PostgreSQL. Below is a list of the t
 - [NPM API](https://docs.npmjs.com/)
 - [React](https://reactjs.org/docs/getting-started.html)
 
-## DevOps
-- [AWS Elastic Beanstalk](https://aws.amazon.com/elasticbeanstalk/)
-- [AWS EC2](https://aws.amazon.com/ec2/)
-- [AWS Relational Database Service](https://aws.amazon.com/rds/)
-- [AWS Virtual Private Cloud](https://aws.amazon.com/vpc/)
-- [AWS IAM](https://aws.amazon.com/iam/)
-- [Travis CI](https://travis-ci.org/)
-- [Docker](https://www.docker.com/)
-
 ## GitHub
 - [Issues](https://help.github.com/en/articles/about-issues)
 - [Milestones](https://help.github.com/en/articles/about-milestones)
