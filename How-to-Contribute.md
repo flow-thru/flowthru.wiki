@@ -16,11 +16,15 @@ If you want to understand how flowthru works or want to debug an issue, you'll w
 First, [fork](https://help.github.com/en/articles/fork-a-repo) the flowthru repository. You can fork using [this link](https://github.com/flow-thru/flowthru/fork). 
 
 Clone your forked repository by running the command:  
-`git clone https://github.com/<USER_NAME>/flowthru.git`   
+
+* `git clone https://github.com/<USER_NAME>/flowthru.git`
+
 where <USER_NAME> is replaced with your GitHub username
 
 Configure your git repository to have access to the official repository by running:  
-`git remote add upstream https://github.com/flow-thru/flowthru.git`  
+
+* `git remote add upstream https://github.com/flow-thru/flowthru.git`
+
 In this command we created an alias, named 'upstream', to the official repository. 
 
 If you ever need to sync your forked repository with the official repository, run the commands:
@@ -34,9 +38,11 @@ Once you have applied changes locally, you'll have to push your changes to your 
 
 #### 1. To push your changes to your fork, first you'll have to ensure you have you changes committed locally.  
 
-You can do this by first staging the file(s) you made changes using the command `git add <FILE_NAME>`.  
+You can do this by first staging the file(s) you made changes using the command
+* `git add <FILE_NAME>`.  
 
-Next you'll want to commit your staged changes. Do this by running the command `git commit -m "replace this with a brief description of the changes that were made"`.  
+Next you'll want to commit your staged changes. Do this by running the command
+* `git commit -m "<COMMIT_MESSAGE"`.  
 
 Finally, you can push (sync) your local changes with your remote fork by running `git push origin master`.
 
@@ -64,20 +70,19 @@ Open the cloned repository in VS Code by clicking **File** > **Open...**
 ### Back End
 Create a new terminal by clicking **Terminal** > **New Terminal**
 
-In the Terminal, run `cd server` to change to the server directory.
-
-Start the server application with the command `go run main.go`
+In the Terminal, run
+* `cd server` to change to the server directory
+* `go run cmd/flowthru-server/main.go` to start the server application 
 
 The server application will be running on http://localhost:3000
 
 ### Front End
 Create a new terminal by clicking **Terminal** > **New Terminal**
 
-In the Terminal, run `cd client` to change to the client directory.
-
-Run the command `npm install` to install all of the Node dependencies.  
-
-Start the client application with the command `npm start`.  
+In the Terminal, run
+* `cd client` to change to the client directory
+* `npm install` to install all of the Node dependencies 
+* `npm start` to the client application
 
 The client application will be running on http://localhost:5000
 
