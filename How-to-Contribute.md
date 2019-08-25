@@ -85,5 +85,3 @@ In the Terminal, run
 * `npm start` to the client application
 
 The client application will be running on http://localhost:5000
-
-### Database
