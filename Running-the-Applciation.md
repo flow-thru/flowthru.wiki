@@ -1,6 +1,5 @@
 
-## Dependencies 
-- [Git](https://git-scm.com/downloads)
+## Dependencies
 - [VS Code](https://code.visualstudio.com/download)
 - [Node.js](https://nodejs.org/en/)
 - [Go](https://golang.org/)
