@@ -3,10 +3,10 @@
 flowthru is an open source application that aims to help organize events in a more streamlined manner.
 
 ## Key features
-- Automatic event publication and advertising
-- Automatic spreadsheet and form management
-- User & Organization Network
+- Automated event publication and advertising
+- Easy spreadsheet and form management
 - Streamlined event check-in system
+- User & Organization Network
 - Organization & Events stats hub
 
 ## History
