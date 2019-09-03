@@ -1,3 +1,13 @@
+
+## Dependencies 
+- [Git](https://git-scm.com/downloads)
+- [VS Code](https://code.visualstudio.com/download)
+- [Node.js](https://nodejs.org/en/)
+- [Go](https://golang.org/)
+- [pgAdmin](https://www.pgadmin.org/)
+
+## Running the Application
+
 Open the cloned repository in VS Code by clicking **File** > **Open...**  
 
 ### Back End
