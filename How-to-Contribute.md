@@ -5,13 +5,6 @@ If you'd like to contribute to the codebase, check out the [list of issues](http
 # Contributing Code
 If you want to understand how flowthru works or want to debug an issue, you'll want to get the source, run it, and make modifications. 
 
-## Dependencies 
-- [Git](https://git-scm.com/downloads)
-- [VS Code](https://code.visualstudio.com/download)
-- [Node.js](https://nodejs.org/en/)
-- [Go](https://golang.org/)
-- [pgAdmin](https://www.pgadmin.org/)
-
 ## Setting Up Your Git Repository
 First, [fork](https://help.github.com/en/articles/fork-a-repo) the flowthru repository. You can fork using [this link](https://github.com/flow-thru/flowthru/fork). 
 
