@@ -1,4 +1,4 @@
-![flowthru](https://github.com/flow-thru/front-end-design/blob/master/art/banners/png/flowthru_plain.png)
+![flowthru](https://github.com/flow-thru/front-end-design/blob/master/art/banners/png/flowthru_plain_large.png)
 
 flowthru is an open source application that aims to help organize events in a more streamlined manner.
 
