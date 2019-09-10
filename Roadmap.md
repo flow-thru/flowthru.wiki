@@ -17,7 +17,7 @@ Legend of annotations:
 
 #### GitHub
 - ~Complete the initial state of the wiki~
-- ~Complete markdown files for the flowthru~
+- ~Complete markdown files for the Flowthru~
 
 #### DevOps
 - ~Create an AWS environment to host the applications~
