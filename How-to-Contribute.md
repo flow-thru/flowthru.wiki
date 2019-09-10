@@ -3,10 +3,10 @@ There are many ways to contribute to the project: logging [bugs](https://github.
 If you'd like to contribute to the codebase, check out the [list of issues](https://github.com/flow-thru/flowthru/issues) and fork the repository to address an issue (see below for instructions on getting the project running). Continue reading for detailed instructions on this.
 
 # Contributing Code
-If you want to understand how flowthru works or want to debug an issue, you'll want to get the source, run it, and make modifications. 
+If you want to understand how Flowthru works or want to debug an issue, you'll want to get the source, run it, and make modifications. 
 
 ## Setting Up Your Git Repository
-First, [fork](https://help.github.com/en/articles/fork-a-repo) the flowthru repository. You can fork using [this link](https://github.com/flow-thru/flowthru/fork). 
+First, [fork](https://help.github.com/en/articles/fork-a-repo) the Flowthru repository. You can fork using [this link](https://github.com/flow-thru/flowthru/fork). 
 
 Clone your forked repository by running the command:  
 
@@ -53,4 +53,4 @@ Once you are done, click `Create pull request` and fill the description box with
 
 
 #### 3. Now that you're pull request is open, we'll review it, apply any changes if needed, and merge it to master  
-You can track progress of you pull request any time by visiting [flowthru's pull request section](https://github.com/flow-thru/flowthru/pulls)
+You can track progress of you pull request any time by visiting [Flowthru's pull request section](https://github.com/flow-thru/flowthru/pulls)
