@@ -12,9 +12,6 @@ Legend of annotations:
 
 # Fall 2019 Roadmap
 
-#### ACM Project Jam
-- :runner: Create presentations and configurations to help students get involved with the project
-
 #### GitHub
 - ~Complete the initial state of the wiki~
 - ~Complete markdown files for the Flowthru~
@@ -27,10 +24,3 @@ Legend of annotations:
 #### Server
 - :runner: Design an initial database architecture for users
 - ~Create a simple backend~
-
-#### Client
-- Create explore Organizations web page
-- Create explore events web page
-- Create events landing web page
-- Create organization landing web page
-- Create the home page
