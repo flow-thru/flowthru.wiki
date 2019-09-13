@@ -15,6 +15,6 @@ Flowthru is built using Go, Javascript, and PostgreSQL. Below is a list of the t
 - [NPM](https://docs.npmjs.com/)
 - [React](https://reactjs.org/docs/getting-started.html)
 ### Resources
-- [Ant](https://ant.design/docs/react/getting-started)
+- [Ant: UI Design](https://ant.design/docs/react/getting-started)
 - [Sample React Project](https://reactjs.org/tutorial/tutorial.html)
 - [React Concepts](https://reactjs.org/docs/hello-world.html)
