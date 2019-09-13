@@ -4,6 +4,10 @@ Flowthru is built using Go, Javascript, and PostgreSQL. Below is a list of the t
 ### Tools
 - [Go](https://golang.org/)
 - [PostgreSQL](https://www.postgresql.org/docs/)
+### Resources
+- [Designing a Back End](https://www.infoq.com/minibooks/domain-driven-design-quickly/)
+- [SQL Introduction](https://www.amazon.com/Fundamentals-Database-Systems-Ramez-Elmasri/dp/0133970779)
+- [Go Tour](https://tour.golang.org/welcome/1)
 
 ## Front end
 ### Tools
