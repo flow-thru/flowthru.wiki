@@ -1,6 +1,6 @@
 
 ## Dependencies
-- [VS Code](https://code.visualstudio.com/download)
+- [VS Code](https://code.visualstudio.com/download) (or any text editor)
 - [Node.js](https://nodejs.org/en/)
 - [Go](https://golang.org/)
 - [pgAdmin](https://www.pgadmin.org/)
