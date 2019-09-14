@@ -26,4 +26,4 @@ In the Terminal, run
 * `npm install` to install all of the Node dependencies 
 * `npm start` to the client application
 
-The client application will be running on http://localhost:5000
+The client application will be running on http://localhost:3000
