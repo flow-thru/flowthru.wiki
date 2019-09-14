@@ -12,5 +12,5 @@
 
 #### Contributing
 * [How to Contribute](https://github.com/flow-thru/flowthru/wiki/How-to-Contribute)
-* [Running the Application](https://github.com/flow-thru/flowthru/wiki/Running-the-Applciation)
+* [Running the Application](https://github.com/flow-thru/flowthru/wiki/Running-the-Application)
 * [Feedback Channels](https://github.com/flow-thru/flowthru/wiki/Feedback-Channels)
