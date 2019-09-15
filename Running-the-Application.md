@@ -16,7 +16,7 @@ In the Terminal, run
 * `cd server` to change to the server directory
 * `go run cmd/flowthru-server/main.go` to start the server application 
 
-The server application will be running on http://localhost:3000
+The server application will be running on http://localhost:5000
 
 ### Front End
 Create a new terminal by clicking **Terminal** > **New Terminal**
