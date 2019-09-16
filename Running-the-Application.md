@@ -11,29 +11,26 @@ These are not required, but recommended if you are unsure of what you are doing
 
 ## Running the Application
 
-### Back End
+### Database
+First, download PostgreSQL via Docker:  
 
-#### Database
-First, start your PostgreSQL server via Docker.
+`docker pull postgres`.
 
-Launch pgAdmin and on the sidebar right click **`Servers`** > **`Create`** > **`Server`**.
+Now create a directory to serve as the local host mount point for Postgres data files:  
 
-Under General, fill the following fields:
-* **`Name`**: flowthru
+`mkdir -p ~/docker/volumes/postgres`
 
-Under Connection, fill the following fields:
-* **`Host name/address`**: localhost
-* **`Port`**: 5432
+Run the Postgres local server by running the following command:
 
-Fill the **`Username`** with a valid role on your PostgreSQL server and click **`Save`**.
+`docker run --rm --name pg-flowthru --env-file ./database/env.list -d -p 5432:5432 -v $HOME/docker/volumes/postgres:/var/lib/postgresql/data  postgres`
 
-On the sidebar, right click **`Databases`** and click **`Create`** > **`Database...`**. Name the database "flowthru".
+Now import the SQL file to assemble the database's tables by running the command:
 
-Right click the newly created database and click `Restore`.
+`docker container exec -i pg-flowthru psql flowthru_db < flowthru_tables.sql`
 
-Under General, for the `Filename` field, set 
+To view the tables, launch pgAdmin.
 
-#### API
+### API
 Open the cloned repository in VS Code by clicking **File** > **Open...**  
 
 Create a new terminal by clicking **Terminal** > **New Terminal**
