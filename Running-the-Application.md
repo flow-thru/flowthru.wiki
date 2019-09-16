@@ -30,7 +30,7 @@ docker run --rm -d --name pg-flowthru \
     --env-file ./database/env.list \
     -p 5432:5432 \
     -v $HOME/docker/volumes/postgres:/var/lib/postgresql/data \
-    -v ./database/init-user.sql:/docker-entrypoint-initdb.d/init-user.sql postgres
+    -v $PWD/database/init-user.sql:/docker-entrypoint-initdb.d/init-user.sql postgres
 ```
 
 Wait 30 seconds for the server to start, then import the SQL file to assemble the database's tables by running the command:
@@ -38,7 +38,7 @@ Wait 30 seconds for the server to start, then import the SQL file to assemble th
 ```
 docker container exec \
     -i pg-flowthru psql \
-    -U flowthru_user flowthru_db < ./database/init_tables.sql
+    -U flowthru_user flowthru_db < $PWD/database/init_tables.sql
 ```
 
 To view the tables, launch pgAdmin, right click `Servers` > `Create` > `Server...`
