@@ -39,7 +39,9 @@ Next you'll want to commit your staged changes. Do this by running the command
 
 `git commit -m "COMMIT_MESSAGE"`.  
 
-Finally, you can push (sync) your local changes with your remote fork by running `git push origin master`.
+Finally, you can push (sync) your local changes with your remote fork by running  
+
+`git push origin master`.
 
 #### 2. Once you have your local changes synced up with your remote fork, now you have to submit a pull request.  
 
