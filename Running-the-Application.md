@@ -26,7 +26,7 @@ Run the Postgres local server by running the following command:
 
 Now import the SQL file to assemble the database's tables by running the command:
 
-`docker container exec -i pg-flowthru psql flowthru_db < ./database/flowthru_tables.sql`
+`docker container exec -i pg-flowthru psql -U flowthru_user flowthru_db < ./database/flowthru_tables.sql`
 
 To view the tables, launch pgAdmin.
 
