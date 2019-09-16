@@ -25,11 +25,21 @@ Now create a directory to serve as the local host mount point for Postgres data 
 
 Run the Postgres local server by running the following command:
 
-`docker run --rm --name pg-flowthru --env-file ./database/env.list -d -p 5432:5432 -v $HOME/docker/volumes/postgres:/var/lib/postgresql/data  postgres`
+```
+docker run --rm -d --name pg-flowthru \
+    --env-file ./database/env.list \
+    -p 5432:5432 \
+    -v $HOME/docker/volumes/postgres:/var/lib/postgresql/data \
+    -v ./database/init-user.sql:/docker-entrypoint-initdb.d/init-user.sql postgres
+```
 
 Wait 30 seconds for the server to start, then import the SQL file to assemble the database's tables by running the command:
 
-`docker container exec -i pg-flowthru psql -U flowthru_user flowthru_db < ./database/flowthru_tables.sql`
+```
+docker container exec \
+    -i pg-flowthru psql \
+    -U flowthru_user flowthru_db < ./database/init_tables.sql
+```
 
 To view the tables, launch pgAdmin, right click `Servers` > `Create` > `Server...`
 
