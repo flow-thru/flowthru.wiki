@@ -32,10 +32,10 @@ Once you have applied changes locally, you'll have to push your changes to your 
 #### 1. To push your changes to your fork, first you'll have to ensure you have you changes committed locally.  
 
 You can do this by first staging the file(s) you made changes using the command
-* `git add <FILE_NAME>`.  
+* `git add FILE_NAME`.  
 
 Next you'll want to commit your staged changes. Do this by running the command
-* `git commit -m "<COMMIT_MESSAGE>"`.  
+* `git commit -m "COMMIT_MESSAGE"`.  
 
 Finally, you can push (sync) your local changes with your remote fork by running `git push origin master`.
 
