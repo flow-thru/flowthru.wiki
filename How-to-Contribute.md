@@ -10,13 +10,13 @@ First, [fork](https://help.github.com/en/articles/fork-a-repo) the Flowthru repo
 
 Clone your forked repository by running the command:  
 
-* `git clone https://github.com/<USER_NAME>/flowthru.git`
+`git clone https://github.com/USER_NAME/flowthru.git`
 
-where <USER_NAME> is replaced with your GitHub username
+where `USER_NAME` is replaced with your GitHub username
 
 Configure your git repository to have access to the official repository by running:  
 
-* `git remote add upstream https://github.com/flow-thru/flowthru.git`
+`git remote add upstream https://github.com/flow-thru/flowthru.git`
 
 In this command we created an alias, named 'upstream', to the official repository. 
 
