@@ -38,7 +38,7 @@ Wait 30 seconds for the server to start, then import the SQL file to assemble th
 ```
 docker container exec \
     -i pg-flowthru \
-    psql -U flowthru_user flowthru_db < $PWD/database/init_tables.sql
+    psql -U flowthru_user flowthru_db < $PWD/database/init-tables.sql
 ```
 
 To view the tables, launch pgAdmin, right click `Servers` > `Create` > `Server...`
