@@ -11,6 +11,8 @@ These are not required, but recommended if you are unsure of what you are doing
 
 ## Running the Application
 
+All instructions assume you are in the directory where you cloned the Flowthru repository
+
 ### Database
 First, download PostgreSQL via Docker:  
 
@@ -28,12 +30,20 @@ Now import the SQL file to assemble the database's tables by running the command
 
 `docker container exec -i pg-flowthru psql -U flowthru_user flowthru_db < ./database/flowthru_tables.sql`
 
-To view the tables, launch pgAdmin.
+To view the tables, launch pgAdmin, right click `Servers` > `Create` > `Server...`
+
+Under General fill in the following:
+* `Name`: flowthru
+
+Under Connection, fill in the following:
+* `Host name/address`: localhost
+* `Port`: 5432
+* 'Username`: flowthru_user
+* `Password`: flowthru
+
+You can view the tables under `flowthru` > `Schemas` > `public` > `Tables` on the sidebar.
 
 ### API
-Open the cloned repository in VS Code by clicking **File** > **Open...**  
-
-Create a new terminal by clicking **Terminal** > **New Terminal**
 
 In the Terminal, run
 * `cd server` to change to the server directory
@@ -42,7 +52,6 @@ In the Terminal, run
 The server application will be running on http://localhost:5000
 
 ### Front End
-Create a new terminal by clicking **Terminal** > **New Terminal**
 
 In the Terminal, run
 * `cd client` to change to the client directory
