@@ -17,7 +17,7 @@ All instructions assume you are in the directory where you cloned the Flowthru r
 ### Database
 First, download PostgreSQL via Docker:  
 
-`docker pull postgres`.
+`docker pull postgres`
 
 Now create a directory to serve as the local host mount point for Postgres data files:  
 
