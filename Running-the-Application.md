@@ -19,15 +19,15 @@ First, start your PostgreSQL server (this process will vary depending on the ope
 On pgAdmin, right click `Servers` on the sidebar and click `Create` > `Server`.
 
 Under General, fill the following fields:
-* `Name`: flowthru
+* **`Name`**: flowthru
 
 Under Connection, fill the following fields:
-* `Host name/address`: localhost
-* `Port`: 5432
+* **`Host name/address`**: localhost
+* **`Port`**: 5432
 
-Fill the `Username` with a valid role on your PostgreSQL server and click `Save`.
+Fill the **`Username`** with a valid role on your PostgreSQL server and click **`Save`**.
 
-On the sidebar, right click `Databases` and click `Create` > `Database...`. Name the database 'flowthru'.
+On the sidebar, right click **`Databases`** and click **`Create`** > **`Database...`**. Name the database 'flowthru'.
 
 Right click the newly created database and click `Restore`.
 
