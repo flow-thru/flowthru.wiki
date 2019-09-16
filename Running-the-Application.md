@@ -33,15 +33,15 @@ Now import the SQL file to assemble the database's tables by running the command
 To view the tables, launch pgAdmin, right click `Servers` > `Create` > `Server...`
 
 Under General fill in the following:
-* `Name`: flowthru
+* **`Name`**: flowthru
 
 Under Connection, fill in the following:
-* `Host name/address`: localhost
-* `Port`: 5432
-* 'Username`: flowthru_user
-* `Password`: flowthru
+* **`Host name/address`**: localhost
+* **`Port`**: 5432
+* **`Username`**: flowthru_user
+* **`Password`**: flowthru
 
-You can view the tables under `flowthru` > `Schemas` > `public` > `Tables` on the sidebar.
+You can view the tables under `flowthru_db` > `Schemas` > `public` > `Tables` on the sidebar.
 
 ### API
 
