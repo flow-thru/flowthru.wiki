@@ -3,7 +3,7 @@
 ### Software
 - [Node.js](https://nodejs.org/en/)
 - [Go](https://golang.org/)
-- [PostgreSQL](https://www.postgresql.org/download/)
+- [PostgreSQL 11](https://www.postgresql.org/download/)
 ### Editors
 These are not required, but recommended
 - [VS Code](https://code.visualstudio.com/download)
