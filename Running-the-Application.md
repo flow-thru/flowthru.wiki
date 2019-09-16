@@ -8,6 +8,7 @@
 These are not required, but recommended if you are unsure of what you are doing
 - [VS Code](https://code.visualstudio.com/download)
 - [pgAdmin 4](https://www.pgadmin.org/)
+- [Postmann](https://www.getpostman.com/)
 
 ## Running the Application
 
