@@ -41,7 +41,7 @@ Under Connection, fill in the following:
 * **`Username`**: flowthru_user
 * **`Password`**: flowthru
 
-You can view the tables under `flowthru_db` > `Schemas` > `public` > `Tables` on the sidebar.
+You can view the tables under `Servers` > `flowthru` > `Databases` > `flowthru_db` > `Schemas` > `public` > `Tables` on the sidebar.
 
 ### API
 
