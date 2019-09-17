@@ -21,7 +21,7 @@ First, download PostgreSQL via Docker:
 
 Now create a directory to serve as the local host mount point for Postgres data files:  
 
-`mkdir -p ~/docker/volumes/postgres`
+`mkdir -p $HOME/docker/volumes/postgres`
 
 Run the Postgres local server by running the following command:
 
