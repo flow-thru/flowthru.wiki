@@ -29,8 +29,7 @@ Run the Postgres local server by running the following command:
 docker run --rm -d --name pg-flowthru \
     --env-file ./database/env.list \
     -p 5432:5432 \
-    -v $HOME/docker/volumes/postgres:/var/lib/postgresql/data \
-    -v $PWD/database/init-user.sql:/docker-entrypoint-initdb.d/init-user.sql postgres
+    -v $HOME/docker/volumes/postgres:/var/lib/postgresql/data postgres
 ```
 
 Wait 30 seconds for the server to start, then import the SQL file to assemble the database's tables by running the command:
