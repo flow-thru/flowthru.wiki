@@ -15,7 +15,7 @@ These are not required, but recommended if you are unsure of what you are doing
 All instructions assume you are at the base of the directory where you cloned the Flowthru repository
 
 ### Database
-First, download PostgreSQL via Docker:  
+First, download the PostgreSQL image via Docker:  
 
 `docker pull postgres`
 
@@ -23,7 +23,7 @@ Now create a directory to serve as the local host mount point for Postgres data 
 
 `mkdir -p $HOME/docker/volumes/postgres`
 
-Run the Postgres local server by running the following command:
+Run the Postgres local server in a container by running the following command:
 
 ```
 docker run --rm -d --name pg-flowthru \
@@ -32,7 +32,7 @@ docker run --rm -d --name pg-flowthru \
     -v $HOME/docker/volumes/postgres:/var/lib/postgresql/data postgres
 ```
 
-Wait 30 seconds for the server to start, then import the SQL file to assemble the database's tables by running the command:
+Wait 30 seconds for the server to completely start, then import the SQL file to assemble the database's tables by running the command:
 
 ```
 docker container exec \
