@@ -12,7 +12,7 @@ These are not required, but recommended if you are unsure of what you are doing
 
 ## Running the Application
 
-All instructions assume you are in the directory where you cloned the Flowthru repository
+All instructions assume you are at the base of the directory where you cloned the Flowthru repository
 
 ### Database
 First, download PostgreSQL via Docker:  
