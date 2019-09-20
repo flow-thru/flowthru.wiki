@@ -12,60 +12,6 @@ These are not required, but recommended if you are unsure of what you are doing
 
 ## Running the Application
 
-All instructions assume you are at the base of the directory where you cloned the Flowthru repository
-
-### Database
-First, download the PostgreSQL image via Docker:  
-
-`docker pull postgres`
-
-Now create a directory to serve as the local host mount point for Postgres data files:  
-
-`mkdir -p $HOME/docker/volumes/postgres`
-
-Run the Postgres local server in a container by running the following command:
-
-```
-docker run --rm -d --name pg-flowthru \
-    --env-file ./database/env.list \
-    -p 5432:5432 \
-    -v $HOME/docker/volumes/postgres:/var/lib/postgresql/data postgres
-```
-
-Wait 30 seconds for the server to completely start, then import the SQL file to assemble the database's tables by running the command:
-
-```
-docker container exec \
-    -i pg-flowthru \
-    psql -U flowthru_user flowthru_db < ${PWD}/database/init-tables.sql
-```
-
-To view the tables, launch pgAdmin, right click `Servers` > `Create` > `Server...`
-
-Under General fill in the following:
-* **`Name`**: flowthru
-
-Under Connection, fill in the following:
-* **`Host name/address`**: localhost
-* **`Port`**: 5432
-* **`Username`**: flowthru_user
-* **`Password`**: flowthru
-
-You can view the tables under `Servers` > `flowthru` > `Databases` > `flowthru_db` > `Schemas` > `public` > `Tables` on the sidebar.
-
-### API
-
-In the Terminal, run
-* `cd server` to change to the server directory
-* `go run cmd/flowthru-server/main.go` to start the server application 
-
-The server application will be running on http://localhost:5000
-
-### Front End
-
-In the Terminal, run
-* `cd client` to change to the client directory
-* `npm install` to install all of the Node dependencies 
-* `npm start` to the client application
-
-The client application will be running on http://localhost:3000
+### [Database](https://github.com/flow-thru/flowthru/tree/master/database/README.md)
+### [API](https://github.com/flow-thru/flowthru/tree/master/server/README.md)
+### [Front End](https://github.com/flow-thru/flowthru/tree/master/client/README.md)
