@@ -3,6 +3,8 @@ There are many ways to contribute to the project: logging [bugs](https://github.
 If you'd like to contribute to the codebase, check out the [list of issues](https://github.com/flow-thru/flowthru/issues) and fork the repository to address an issue (see below for instructions on getting the project running). Continue reading for detailed instructions on this.
 
 # Contributing Code
+There are two methods to contribute to code. If you are associated with a [Flowthru Team](https://github.com/orgs/flow-thru/teams), you want to use branching. If you are not part of a Flowthru team, you have to use forking.
+
 If you want to understand how Flowthru works or want to debug an issue, you'll want to get the source, run it, and make modifications. 
 
 ## Setting Up Your Git Repository
