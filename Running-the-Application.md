@@ -11,7 +11,7 @@ These are not required, but recommended if you are unsure of what you are doing
 - [Postman](https://www.getpostman.com/)
 
 ## Running the Application
-
-### [Database](https://github.com/flow-thru/flowthru/tree/master/database/README.md)
-### [API](https://github.com/flow-thru/flowthru/tree/master/server/README.md)
-### [Front End](https://github.com/flow-thru/flowthru/tree/master/client/README.md)
+The order you run the steps are crucial, as the API relies on the database, and the Front End relies on the API.
+### 1. [Database](https://github.com/flow-thru/flowthru/tree/master/database/README.md)
+### 2. [API](https://github.com/flow-thru/flowthru/tree/master/server/README.md)
+### 3. [Front End](https://github.com/flow-thru/flowthru/tree/master/client/README.md)
