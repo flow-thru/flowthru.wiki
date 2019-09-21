@@ -4,13 +4,17 @@ First, [fork](https://help.github.com/en/articles/fork-a-repo) the Flowthru repo
 
 Clone your forked repository by running the command:  
 
-`git clone https://github.com/USER_NAME/flowthru.git`
+```
+git clone https://github.com/USER_NAME/flowthru.git
+```
 
 where `USER_NAME` is replaced with your GitHub username
 
 Configure your git repository to have access to the official repository by running:  
 
-`git remote add upstream https://github.com/flow-thru/flowthru.git`
+```
+git remote add upstream https://github.com/flow-thru/flowthru.git
+```
 
 In this command we created an alias, named 'upstream', to the official repository. 
 
@@ -27,15 +31,21 @@ Once you have applied changes locally, you'll have to push your changes to your 
 
 You can do this by first staging the file(s) you made changes using the command  
 
-`git add FILE_NAME`.  
+```
+git add FILE_NAME
+```  
 
 Next you'll want to commit your staged changes. Do this by running the command  
 
-`git commit -m "COMMIT_MESSAGE"`.  
+```
+git commit -m "COMMIT_MESSAGE"
+``` 
 
 Finally, you can push (sync) your local changes with your remote fork by running  
 
-`git push origin master`.
+```
+git push origin master
+```
 
 #### 2. Once you have your local changes synced up with your remote fork, now you have to submit a pull request.  
 
