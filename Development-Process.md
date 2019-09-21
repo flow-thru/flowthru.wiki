@@ -1,8 +1,8 @@
 ## Roadmap
-This project has a 6 month high level [Roadmap](https://github.com/flow-thru/flow/wiki/Roadmap) which defines high level features to be addressed in this timeframe.
+This project has a year long high level [Roadmap](https://github.com/flow-thru/flow/wiki/Roadmap) which defines high level features to be addressed in this timeframe.
 
 ## Milestones
-We will work in Monthly iterations on the items on the roadmap. We will begin a [milestone](https://github.com/flow-thru/flowthru/milestones) on a Friday and end on a Friday, meaning that each milestone can have a different duration, depending on how the weeks align.
+We will work in monthly iterations on the items on the roadmap. We will begin a [milestone](https://github.com/flow-thru/flowthru/milestones) on a Friday and end on a Friday, meaning that each milestone can have a different duration, depending on how the weeks align.
 
 At the end of each milestone, we want to have a version of Flowthru that is useable and stable. The work planned during a milestone is captured in the milestone plan. Plans consist of prioritized features and bugs to fix.
 
