@@ -10,7 +10,7 @@ Legend of annotations:
 | :runner: | on-going work |
 
 
-# 2019 Fall - 2020 Spring Roadmap
+# Roadmap
 
 #### GitHub
 - ~Complete the initial state of the wiki~
