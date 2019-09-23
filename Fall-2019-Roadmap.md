@@ -13,15 +13,11 @@ Legend of annotations:
 # Roadmap
 This roadmap covers what needs to be done in order to have users create profiles, create events, and join events
 
-#### GitHub
+#### Set up
 - ~Complete the initial state of the wiki~
 - ~Complete markdown files for the Flowthru~
-
-#### DevOps
 - ~Create an AWS environment to host the applications~
 - ~Create DockerFiles for development and deployment~
 - ~Create CI and CD pipelines~
-
-#### Server
-- :runner: Design an initial database architecture for users
+- ~Design an initial database architecture for users~
 - ~Create a simple backend~
