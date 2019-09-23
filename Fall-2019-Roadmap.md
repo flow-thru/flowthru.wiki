@@ -11,6 +11,7 @@ Legend of annotations:
 
 
 # Roadmap
+This roadmap covers what needs to be done in order to have users create profiles, create events, and join events
 
 #### GitHub
 - ~Complete the initial state of the wiki~
