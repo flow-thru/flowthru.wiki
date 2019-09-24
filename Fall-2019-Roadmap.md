@@ -31,11 +31,14 @@ This roadmap covers basic user, organization, & event functionalities.
 - Add the functionality for users to create and delete an organization
 - Give organizations public pages that users can visit
 - Incorporate the ability for users to join and leave organizations
+- Give owners the ability to assign specific tags to their organization
 
 #### Events
 - Add the functionality for users to create and delete events under themselves or an organization
 - Implement event RSVP System
 - Implement event Check In System
+- Give owners the ability to assign specific tags to their events
+- Create a HUB that allows event owners to view data with regards to their event
 
 #### Exploration
 - Add the functionality to search for organizations and events
