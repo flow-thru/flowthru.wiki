@@ -43,6 +43,7 @@ This roadmap covers basic user, organization, & event functionalities.
 - Create a HUB that allows event owners to view data with regards to their event
 
 #### Notifications
+- Create an inbox for users
 - Allow organizations to send out messages to its members
 - Allow for event owners to send out messages to users who have RSVP'd
 
