@@ -14,13 +14,13 @@ Legend of annotations:
 This roadmap covers basic user, organization, & event functionalities.
 
 #### Set up
-- ~Complete the initial state of the wiki~
-- ~Complete markdown files for the Flowthru~
-- ~Create an AWS environment to host the applications~
-- ~Create DockerFiles for development and deployment~
-- ~Create CI/CD pipelines~
-- ~Design an initial database architecture~
-- ~Create a simple backend~
+- [x] Complete the initial state of the wiki~
+- [x] Complete markdown files for the Flowthru~
+- [x] Create an AWS environment to host the applications~
+- [x] Create DockerFiles for development and deployment~
+- [x] Create CI/CD pipelines~
+- [x] Design an initial database architecture~
+- [x] Create a simple backend~
 
 #### User Profiles
 - Add the ability for users to create and access their profiles
@@ -37,8 +37,14 @@ This roadmap covers basic user, organization, & event functionalities.
 - Add the functionality for users to create and delete events under themselves or an organization
 - Implement event RSVP System
 - Implement event Check In System
+    - Add the ability for users to check in with QR codes
+    - Incorporate the ability for attendees to rate the event after it is over
 - Give owners the ability to assign specific tags to their events
 - Create a HUB that allows event owners to view data with regards to their event
+
+## Notifications
+- Allow organizations to send out messages to its members
+- Allow for event owners to send out messages to users who have RSVP'd
 
 #### Exploration
 - Add the functionality to search for organizations and events
