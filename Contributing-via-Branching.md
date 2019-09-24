@@ -50,4 +50,4 @@ Once you have filled out the description box with any necessary information, cli
 <img src="https://github.com/flow-thru/devops-design/blob/master/instructions/branch_submit_pull_request.png" alt="alt text" width="300">   
 
 #### 3. Now that you're pull request is open, we'll review it, apply any changes if needed, and merge it to master  
-You can track progress of you pull request any time by visiting [Flowthru's pull request section](https://github.com/flow-thru/flowthru/pulls)
+You can track progress of you pull request any time by visiting [Flowthru's pull request section](https://github.com/flow-thru/flowthru/pulls). When the pull request is merged into master, the branch will be deleted as all of the changed are now on master -- it would be redundant to keep the branch.  
