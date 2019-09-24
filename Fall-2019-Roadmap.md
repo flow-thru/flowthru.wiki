@@ -42,7 +42,7 @@ This roadmap covers basic user, organization, & event functionalities.
 - Give owners the ability to assign specific tags to their events
 - Create a HUB that allows event owners to view data with regards to their event
 
-## Notifications
+#### Notifications
 - Allow organizations to send out messages to its members
 - Allow for event owners to send out messages to users who have RSVP'd
 
