@@ -12,3 +12,5 @@ Issues are classified into following labels. When creating an issue, one must en
 |`wont do` | Feature that will not be worked on.|
 |`duplicate` | This issue already exists.|
 |`question` | Question regarding an existing feature or issue.|
+
+In addition to labeling the issue, please be sure to associate the issue with its associated milestone (if it has one).
