@@ -11,13 +11,32 @@ Legend of annotations:
 
 
 # Roadmap
-This roadmap covers what needs to be done in order to have users create profiles, create events, and join events
+This roadmap covers basic user, organization, & event functionalities.
 
 #### Set up
 - ~Complete the initial state of the wiki~
 - ~Complete markdown files for the Flowthru~
 - ~Create an AWS environment to host the applications~
 - ~Create DockerFiles for development and deployment~
-- ~Create CI and CD pipelines~
-- ~Design an initial database architecture for users~
+- ~Create CI/CD pipelines~
+- ~Design an initial database architecture~
 - ~Create a simple backend~
+
+#### User Profiles
+- Add the ability for users to create and access their profiles
+- Create public user profile pages
+- Implement a following system wherein users can view other users' profiles
+
+#### Organizations
+- Add the functionality for users to create and delete an organization
+- Give organizations public pages that users can visit
+- Incorporate the ability for users to join and leave organizations
+
+#### Events
+- Add the functionality for users to create and delete events under themselves or an organization
+- Implement event RSVP System
+- Implement event Check In System
+
+#### Exploration
+- Add the functionality to search for organizations and events
+- Implement the ability to filter through searched organization/events
