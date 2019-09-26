@@ -14,13 +14,13 @@ Legend of annotations:
 This roadmap covers basic user, organization, & event functionalities.
 
 #### Set up
-- [x] Complete the initial state of the wiki~
-- [x] Complete markdown files for the Flowthru~
-- [x] Create an AWS environment to host the applications~
-- [x] Create DockerFiles for development and deployment~
-- [x] Create CI/CD pipelines~
-- [x] Design an initial database architecture~
-- [x] Create a simple backend~
+- [x] Complete the initial state of the wiki
+- [x] Complete markdown files for the Flowthru
+- [x] Create an AWS environment to host the applications
+- [x] Create DockerFiles for development and deployment
+- [x] Create CI/CD pipelines
+- [x] Design an initial database architecture
+- [x] Create a simple backend
 
 #### User Profiles
 - Add the ability for users to create and access their profiles
