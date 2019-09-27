@@ -9,7 +9,7 @@ git clone https://github.com/flow-thru/flowthru.git
 The repository is configured so no one can directly push to master, therefore you will have to create your own branch when implementing a feature. To do so, run the command below while on the master branch.
 
 ```
-git branch -d MY_BRANCH_NAME
+git branch MY_BRANCH_NAME
 ```
 
 Replace `MY_BRANCH_NAME` with a name that describes the feature you plan on implementing.
