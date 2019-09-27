@@ -1,16 +1,16 @@
 Flowthru is built using Go, Javascript, and PostgreSQL. Below is a list of the technologies currently in use. If you wish to run the application, please refer to the [Running the Application](https://github.com/flow-thru/flowthru/wiki/Running-the-Application) section of the wiki for recommended installation instructions and steps.
 
-### Back end
+### Backend
 - [Go](https://golang.org/)
 - [PostgreSQL](https://www.postgresql.org/docs/)
 
-### Front end
+### Frontend
 - [Node.js](https://nodejs.org/en/docs/)
 - [NPM](https://docs.npmjs.com/)
 - [React](https://reactjs.org/docs/getting-started.html)
 
 ### Services
-- [AWS Cognito](https://aws.amazon.com/cognito/)
+- [Auth0](https://auth0.com/)
 - [AWS Relational Database Service](https://aws.amazon.com/rds/)
 - [AWS Elastic Beanstalk](https://aws.amazon.com/elasticbeanstalk/)
 
