@@ -4,7 +4,7 @@ Issues are classified into following labels. When creating an issue, one must en
 |Label|Description|
 |---|---|
 |`milestone plan`| Outline of items from the roadmap that are being addressed.|
-|`feature` | Enhancement that is to be added to the project. Typically used for on a pull request. |
+|`feature` | Enhancement that is to be added to the project.|
 |`feature-request` | Request to change or to add new feature.|
 |`backend` | Issue that relates to a backend implementation.|
 |`frontend` | Issue that relates to a frontend implementation.|
