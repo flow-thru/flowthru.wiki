@@ -9,11 +9,13 @@ git clone https://github.com/flow-thru/flowthru.git
 The repository is configured so no one can directly push to master, therefore you will have to create your own branch when implementing a feature. To do so, run the command below while on the master branch.
 
 ```bash
-git branch MY_BRANCH_NAME    # Creates branch named MY_BRANCH_NAME
-git checkout MY_BRANCH_NAME  # Switched to MY_BRANCH_NAME
+git branch MY_NAME/MY_BRANCH_NAME    # Creates branch named MY_NAME/MY_BRANCH_NAME
+git checkout MY_NAME/MY_BRANCH_NAME  # Switched to MY_NAME/MY_BRANCH_NAME
 ```
 
-Replace `MY_BRANCH_NAME` with a name that describes the feature you plan on implementing.
+Replace `MY_BRANCH_NAME` with a name that describes the feature you plan on implementing. Replace `MY_NANE` with your name.
+
+**It is important to prepend your branch name with your name so we can uniquely identify which branch belongs to who**
 
 You are now set to make changes to the codebase. If you plan on contributing significant changes, please discuss with the assignee of the issue first before starting to work on the issue. 
 
@@ -37,7 +39,7 @@ git commit -m "COMMIT_MESSAGE"
 Finally, you can push (sync) your local changes with the remote version of your branch with the command below. 
 
 ```
-git push origin MY_BRANCH_NAME
+git push origin MY_NAME/MY_BRANCH_NAME
 ```
 
 #### 2. Once you have your local changes on the Flowthru repository, now you have to submit a pull request.  
