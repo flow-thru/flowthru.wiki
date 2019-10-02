@@ -1,5 +1,5 @@
 ## Issue Types
-Issues are classified into following labels. When creating an issue, one must ensure it is assigned to one of these labels.
+Issues are classified into following labels. When creating an issue, one must ensure it is assigned to one of these labels. Below are some of the available labels and their descriptions. Please refer to the [repository's label page](https://github.com/flow-thru/flowthru/labels) to see all available labels.
 
 |Label|Description|
 |---|---|
@@ -23,4 +23,4 @@ When creating an issue that requires an implementation, it is good idea to assig
 |`medium`| Mid difficultly issue to be worked on.|
 |`challenging`| Challenging issue to be worked on.|
 
-In addition to labeling the issue, please be sure to associate the issue with its associated milestone (if it has one).
+In addition to labeling the issue, please be sure to associate the issue with its associated milestone (if it has one).  
