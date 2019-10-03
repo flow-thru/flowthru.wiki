@@ -17,7 +17,9 @@ Replace `MY_BRANCH_NAME` with a name that describes the feature you plan on impl
 
 **It is important to prepend your branch name with your name so we can uniquely identify which branch belongs to who**
 
-You are now set to make changes to the codebase. If you plan on contributing significant changes, please discuss with the assignee of the issue first before starting to work on the issue. It is also helpful to indicate that you are working on the issue. This can be done by assigning yourself the issue. You can assign yourself an issue by visiting the issue's page, clicking `Assignees` on the top right corner of the issue, and selecting yourself.
+You are now set to make changes to the codebase. If you plan on contributing significant changes, please discuss with the assignee of the issue first before starting to work on the issue. 
+
+> **NOTE:** It is also helpful to indicate that you are working on the issue. This can be done by assigning yourself the issue. You can assign yourself an issue by visiting the issue's page, clicking `Assignees` on the top right corner of the issue, and selecting yourself.
 
 ## Submitting Your Changes
 Once you have applied changes locally, you'll have to push your changes and submit a pull request for a code review. Mention the issue number and link it when creating a pull request.
