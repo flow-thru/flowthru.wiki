@@ -1,6 +1,6 @@
 ![flowthru](https://github.com/flow-thru/front-end-design/blob/master/banners/png/flowthru_plain.png)
 
-Flowthru is an open source application that aims to help organize events in a more streamlined manner.
+Flowthru is a self-hosted open source application that aims to help organize events in a more streamlined manner.
 
 ## Key features
 - Automated event publication and advertising
