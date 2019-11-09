@@ -23,7 +23,7 @@ This roadmap covers basic user, organization, & event functionalities.
 - [x] Create a simple backend
 
 #### User Profiles
-:runner: Add the ability for users to create and access their profiles
+- :runner: Add the ability for users to create and access their profiles
 - Create public user profile pages
 - Implement a following system wherein users can view other users' profiles
 
