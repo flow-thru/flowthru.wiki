@@ -5,8 +5,8 @@
 #### Project Management
 * [Design Specification](https://github.com/flow-thru/flowthru/wiki/Design-Specification)
 * [Development Process](https://github.com/flow-thru/flowthru/wiki/Development-Process)
-* [Roadmap](https://github.com/flow-thru/flowthru/wiki/Fall-2019-Roadmap)
-* [Milestones](https://github.com/flow-thru/flowthru/wiki/Fall-2019-Milestones)
+* [Roadmap](https://github.com/flow-thru/flowthru/wiki/2019-Roadmap)
+* [Milestones](https://github.com/flow-thru/flowthru/wiki/2019-Milestones)
 * [Issue Tracking](https://github.com/flow-thru/flowthru/wiki/Issue-Tracking)
 * [Release Process](https://github.com/flow-thru/flowthru/wiki/Release-Process)
 
