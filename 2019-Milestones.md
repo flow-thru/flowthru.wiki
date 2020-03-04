@@ -1,4 +1,4 @@
-Milestones are a development practice we utilize to tackle issues on the [Fall 2019 Roadmap](https://github.com/flow-thru/flowthru/wiki/Fall-2019-Roadmap). You can view milestones in the [milestones 
+Milestones are a development practice we utilize to tackle issues on the [2019 Roadmap](https://github.com/flow-thru/flowthru/wiki/2019-Roadmap). You can view milestones in the [milestones 
 section](https://github.com/flow-thru/flowthru/milestones) of the repository's issues tab.
 
 #### November 2019
