@@ -1,1 +1,1 @@
-* [Fall 2019 - Spring 2020 Roadmap](https://github.com/flow-thru/flowthru/wiki/Fall-2019-&-Spring-2020-Roadmap)
+* [2019 Roadmap](https://github.com/flow-thru/flowthru/wiki/2019-Roadmap)
