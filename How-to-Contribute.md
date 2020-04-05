@@ -4,7 +4,7 @@ If you'd like to contribute to the codebase, there are two methods of doing so:
 
 1. Check out the [list of current issues](https://github.com/flow-thru/flowthru/issues) and fork (or branch if you are on a [Flowthru Team](https://github.com/orgs/flow-thru/teams)) the repository to address an issue (see below for instructions on getting the project running).
 
-2. View the current [milestone](https://github.com/flow-thru/flowthru/wiki/Milestones) and create an issue based off a listed feature. Follow by contributing code. Features that already have an issue for them have an issue number next to them. You can find the current milestone and its plan on the sidebar of the wiki.
+2. View the current [milestone](https://github.com/flow-thru/flowthru/wiki/Milestones) and create an issue based off a listed feature. Follow by [contributing code](https://github.com/flow-thru/flowthru/wiki/How-to-Contribute#contributing-code). Features that already have an issue for them have an issue number next to them. You can find the current milestone and its plan on the sidebar of the wiki.
 
 
 
