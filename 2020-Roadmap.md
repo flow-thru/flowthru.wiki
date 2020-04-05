@@ -17,17 +17,21 @@ This roadmap covers basic user, organization, & event functionalities.
 - Rework design spec to encapsulate the new 2020 path of the application
 
 #### User Profiles
-- Public user profile page
+- Create the frontend for public user profiles
 
 #### Organizations
-- Page to create an organization
+- Create the frontend for
+    - Organization landing page
+    - Create an organization
 
 #### Events
-- Event page
+- Create the frontend for
+    - Event landing page
+    - Create an event
 
 #### Exploration
-- Event & organization tags
-- Filtering search results
+- Create frontend for event & organization tags
+- Create frontend for filtering search results
 
 #### Notifications
-- Notification area page
+- Create frontend for notification area
