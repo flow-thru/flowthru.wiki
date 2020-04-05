@@ -11,4 +11,6 @@ If you'd like to contribute to the codebase, there are two methods of doing so:
 # Contributing Code
 If you want to understand how Flowthru works or want to debug an issue, you'll want to get the source, run it, and make modifications. 
 
-There are two methods to contribute to code. If you are associated with a [Flowthru Team](https://github.com/orgs/flow-thru/teams), you want to use [branching](https://github.com/flow-thru/flowthru/wiki/Contributing-Via-Branching). If you are not part of a Flowthru team, you have to use [forking](https://github.com/flow-thru/flowthru/wiki/Contributing-Via-Forking).
+There are two methods to contribute to code.
+1. If you are **associated with a [Flowthru Team](https://github.com/orgs/flow-thru/teams)**, you want to use [branching](https://github.com/flow-thru/flowthru/wiki/Contributing-Via-Branching)
+2. If you are **not part of a Flowthru Team**, you have to use [forking](https://github.com/flow-thru/flowthru/wiki/Contributing-Via-Forking).
