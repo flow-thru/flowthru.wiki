@@ -12,6 +12,9 @@ Legend of annotations:
 # Roadmap
 This roadmap covers basic user, organization, & event functionalities.
 
+#### Management
+:runner: Restructure documentation to allow flexibility
+
 #### Ops
 - Remove design repositories
 - Rework design spec to encapsulate the new 2020 path of the application
