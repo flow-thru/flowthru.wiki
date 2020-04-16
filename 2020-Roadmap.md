@@ -13,7 +13,7 @@ Legend of annotations:
 This roadmap covers basic user, organization, & event functionalities.
 
 #### Management
-:runner: Restructure documentation to allow flexibility
+- :runner: Restructure documentation to allow flexibility
 
 #### Ops
 - Remove design repositories
