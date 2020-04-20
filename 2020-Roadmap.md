@@ -18,6 +18,7 @@ This roadmap covers basic user, organization, & event functionalities.
 #### Ops
 - :runner: Remove design repositories
 - :runner: Simplify instructions to run applications
+- :runner: Set up GitHub workflows
 
 #### User Profiles
 - :runner: Create the frontend for public user profiles
