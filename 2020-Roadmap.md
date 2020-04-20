@@ -16,11 +16,11 @@ This roadmap covers basic user, organization, & event functionalities.
 - :runner: Restructure documentation to allow flexibility
 
 #### Ops
-- Remove design repositories
-- Simplify instructions to run applications
+- :runner: Remove design repositories
+- :runner: Simplify instructions to run applications
 
 #### User Profiles
-- Create the frontend for public user profiles
+- :runner: Create the frontend for public user profiles
 
 #### Organizations
 - Create the frontend for
@@ -33,6 +33,7 @@ This roadmap covers basic user, organization, & event functionalities.
     - Create an event
 
 #### Exploration
+- :runner: Create a basic home page
 - Create frontend for event & organization tags
 - Create frontend for filtering search results
 
