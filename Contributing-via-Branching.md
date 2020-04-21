@@ -48,11 +48,11 @@ git push origin MY_NAME/MY_BRANCH_NAME
 
 You can submit a pull request by navigating to the [Flowthru branches](https://github.com/flow-thru/flowthru/branches), clicking your branch, and clicking the `New Pull Request` button  
   
-<img src="https://github.com/flow-thru/devops-design/blob/master/instructions/branch_new_pull_request.png" alt="alt text" width="300">   
+<img src="https://github.com/flow-thru/resources/blob/master/instructions/branch_new_pull_request.png" alt="alt text" width="300">   
   
 Once you have filled out the description box with any necessary information, click `Create Pull Request`
 
-<img src="https://github.com/flow-thru/devops-design/blob/master/instructions/branch_submit_pull_request.png" alt="alt text" width="300">   
+<img src="https://github.com/flow-thru/resources/blob/master/instructions/branch_submit_pull_request.png" alt="alt text" width="300">   
 
 #### 3. Now that you're pull request is open, we'll review it, apply any changes if needed, and merge it to master  
 You can track progress of you pull request any time by visiting [Flowthru's pull request section](https://github.com/flow-thru/flowthru/pulls). When the pull request is merged into master, the branch will be deleted as all of the changed are now on master -- it would be redundant to keep the branch.  
