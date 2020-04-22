@@ -22,6 +22,7 @@ This roadmap covers basic user, organization, & event functionalities.
 
 #### User Profiles
 - :runner: Create the frontend for public user profiles
+- Create authentication system
 
 #### Organizations
 - Create the frontend for
