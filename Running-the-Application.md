@@ -1,3 +1,5 @@
+All commands must be ran at the root directory
+
 ## Web App
 #### Prerequisites
 - [Node.js](https://nodejs.org/en/)
