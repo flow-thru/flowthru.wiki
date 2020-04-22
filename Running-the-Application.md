@@ -1,4 +1,23 @@
-The order you run the steps are crucial, as the API relies on the database, and the Front End relies on the API.
-### 1. [Database](https://github.com/flow-thru/flowthru/tree/master/database/README.md)
-### 2. [Backend](https://github.com/flow-thru/flowthru/tree/master/server/README.md)
-### 3. [Frontend](https://github.com/flow-thru/flowthru/tree/master/client/README.md)
+## Web App
+#### Prerequisites
+- [Node.js](https://nodejs.org/en/)
+
+#### Running
+```shell
+$ make web-app-run  # Run the application
+```
+
+## Backend
+#### Prerequisites
+- [Go 1.14](https://golang.org/dl/)
+- [Docker](https://www.docker.com/get-started)
+
+#### Running
+```shell
+$ make database-build  # Build database
+$ make database-run    # Start database
+$ make backend-run     # Start backend
+```
+
+## Extra
+See [MakeFile](https://github.com/flow-thru/flowthru/blob/master/makefile) for more commands
