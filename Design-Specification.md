@@ -1,3 +1,3 @@
-You can view the design specification document by clicking [here](https://docs.google.com/document/d/1Uh596SBWc93lLE5cghyQGpzhTPV06g_AtsYCDdrhb-I/edit?usp=sharing). This document outlines goals the application should achieve, the tool & technologies, and security measures. It is the basis of creating our roadmaps and milestones.  
+You can view the design specification document by clicking [here](https://docs.google.com/document/d/19L1OiNb7AWRz8nwVSQ8rhMLxp_MOoh5v6FF17kyU3xE/edit?usp=sharing). This document outlines goals the application should achieve, the tool & technologies, and security measures. It is the basis of creating our roadmaps and milestones.  
 
-If you wish to contribute to the document, please email opensource@flowthru.io
+If you wish to contribute to the document, please email oscarolazabal.dev@gmail.com
