@@ -22,7 +22,7 @@ $ make database-stop   # Stop the database
 $ make database-remove # Delete the database from your system
 ```
 
-#### Run Backend
+#### Run API
 ```shell
 # Database has to be built and running
 $ make backend-run     # Start the backend
