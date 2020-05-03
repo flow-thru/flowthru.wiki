@@ -3,7 +3,7 @@
 [Toolchain](https://github.com/flow-thru/flowthru/wiki/Toolchain)  
 
 ## Project Management
-[Design Specification](https://github.com/flow-thru/flowthru/wiki/Design-Specification)  
+[Version 1.0 Strategy](https://github.com/flow-thru/flowthru/wiki/Version-1.0-Strategy)  
 [Development Process](https://github.com/flow-thru/flowthru/wiki/Development-Process)  
 [Roadmap](https://github.com/flow-thru/flowthru/wiki/2020-Roadmap)  
 [Milestones](https://github.com/flow-thru/flowthru/wiki/2020-Milestones)  
