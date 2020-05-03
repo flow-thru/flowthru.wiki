@@ -1,3 +1,9 @@
-You can view the design specification document by clicking [here](https://docs.google.com/document/d/19L1OiNb7AWRz8nwVSQ8rhMLxp_MOoh5v6FF17kyU3xE/edit?usp=sharing). This document outlines goals the application should achieve, the tool & technologies, and security measures. It is the basis of creating our roadmaps and milestones.  
+# Overview
+### Narrative
+Flowthru is an open source application that aims to help organize events in a streamline manner. The application 
 
-If you wish to contribute to the document, please email oscarolazabal.dev@gmail.com
+### Customer
+### Existing Solutions
+### Goals
+# Definitions of Success
+# What is shipping in v1
