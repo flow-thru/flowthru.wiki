@@ -14,11 +14,18 @@ $ make web-app-run  # Run the application
 - [Go 1.14](https://golang.org/dl/)
 - [Docker](https://www.docker.com/get-started)
 
-#### Running
+#### Run Database
 ```shell
-$ make database-build  # Build database
-$ make database-run    # Start database
-$ make backend-run     # Start backend
+$ make database-build  # Create the database
+$ make database-run    # Run the database
+$ make database-stop   # Stop the database
+$ make database-remove # Delete the database from your system
+```
+
+#### Run Backend
+```shell
+# Database has to be built and running
+$ make backend-run     # Start the backend
 ```
 
 ## Extra
