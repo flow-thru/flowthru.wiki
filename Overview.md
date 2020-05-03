@@ -3,11 +3,10 @@
 Flowthru is a self-managed open source application that aims to help organize events in a more streamlined manner.
 
 ## Key features
-- Automated event publication and advertising
-- Easy spreadsheet and form management
-- Streamlined event check-in system
-- User & Organization Network
-- Organization & Events stats hub
+- User and Organization network
+- Automatic event publication and advertising
+- Streamlined event check-in systems
+- Management tools and statistics
 
 ## History
 Flowthru started as a concept during a [ACM CSUF Project Jam](http://acm.ecs.fullerton.edu). Initially the concept was proposed to help fix the issue of congestion during the check-in process of ACM events. Since then, the concept has grown to become a network that allows user to create organizations, publish events, and manage events in a more streamlined manner.
