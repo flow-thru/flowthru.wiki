@@ -20,24 +20,46 @@ This roadmap covers basic user, organization, & event functionalities.
 - :runner: Simplify instructions to run applications
 - :runner: Set up GitHub workflows
 
+#### Administration
+- Administration page
+    - Basic UI
+- Templates
+    - Change layout for organizations
+        - Basic UI
+
 #### User Profiles
-- :runner: Create the frontend for public user profiles
-- Create authentication system
+- :runner: Public user profiles
+    - Basic UI
+    - Load content of user via backend services
+- User authentication
+    - Token-based authentication system
+    - UI to login or create account
 
 #### Organizations
-- Create the frontend for
-    - Organization landing page
-    - Create an organization
+- Organization landing page
+    - Basic UI
+    - Populate page with backend services
+- Organization creation
+    - UI to create
+    - Register event creation
 
 #### Events
-- Create the frontend for
-    - Event landing page
-    - Create an event
+- Event landing page
+    - Basic UI
+    - Populate page with backend services
+- Event creation
+    - UI to create
+    - Register event creation
 
 #### Exploration
-- :runner: Create a basic home page
-- Create frontend for event & organization tags
-- Create frontend for filtering search results
+- :runner: Homepage
+    - Basic UI
+- Search Engine
+    - Basic functionality
+    - Event & organization tags
+    - Filtering search results
 
 #### Notifications
-- Create frontend for notification area
+- Notification area
+    - UI to view notifications
+    - Send & receive notifications
