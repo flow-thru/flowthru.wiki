@@ -21,6 +21,6 @@ There are many event management applications out there, but their features are l
 # What is shipping in v1
 1. Creation and management of users, events, and organizations
 2. Ability to distribute event & organization information via notifications and alerts.
-1. Automated script to set up Flowthru on your servers
+1. Automated script to set up Flowthru client, API, and database on your Linux servers
 2. Identity and Access Management System
 3. Global configuration settings to adjust layout of pages and user/organization capabilities
