@@ -7,7 +7,10 @@ All commands must be ran at the root directory
 
 #### Running
 ```shell
-$ make web-app-run  # Run the application
+$ cd web-app        # Change to web-app directory
+$ yarn install      # Install dependencies
+$ yarn start        # Run web application
+$ yarn test         # Test web application
 ```
 
 ## Backend
@@ -16,19 +19,11 @@ $ make web-app-run  # Run the application
 - [Docker](https://www.docker.com/get-started)
 - [Yarn](https://classic.yarnpkg.com/en/docs/install#debian-stable)
 
-#### Run Database
+#### Running
 ```shell
-$ make database-build  # Create the database
-$ make database-run    # Run the database
-$ make database-stop   # Stop the database
-$ make database-remove # Delete the database from your system
+# All commands are ran at the root directory
+$ yarn install         # Install dependencies
+$ yarn start           # Run database and API
+$ yarn stop            # Stop database
+$ yarn test            # Test API/Database
 ```
-
-#### Run API
-```shell
-# Database has to be built and running
-$ make backend-run     # Start the backend
-```
-
-## Extra
-See [MakeFile](https://github.com/flow-thru/flowthru/blob/master/makefile) for more commands
