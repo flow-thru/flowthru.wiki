@@ -24,6 +24,5 @@ $ yarn test         # Test web application
 # All commands are ran at the root directory
 $ yarn install         # Install dependencies
 $ yarn start           # Run database and API
-$ yarn stop            # Stop database
 $ yarn test            # Test API/Database
 ```
