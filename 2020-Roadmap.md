@@ -54,10 +54,17 @@ This roadmap covers basic user, organization, & event functionalities.
 #### Exploration
 - :runner: Homepage
     - Basic UI
+    - Filter Contents
+    - Use database content
 - Search Engine
     - Basic functionality
-    - Event & organization tags
-    - Filtering search results
+- Trending Page
+    - Basic UI
+    - Filter Contents
+    - Use database content
+- Top Organization
+    - Basic UI
+    - Filter Organizations based on Tags
 
 #### Notifications
 - Notification area
