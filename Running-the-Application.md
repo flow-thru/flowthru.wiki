@@ -10,7 +10,6 @@ All commands must be ran at the root directory
 $ cd web-app        # Change to web-app directory
 $ yarn install      # Install dependencies
 $ yarn start        # Run web application
-$ yarn test         # Test web application
 ```
 
 ## Backend
@@ -24,5 +23,4 @@ $ yarn test         # Test web application
 # All commands are ran at the root directory
 $ yarn install         # Install dependencies
 $ yarn start           # Run database and API
-$ yarn test            # Test API/Database
 ```
