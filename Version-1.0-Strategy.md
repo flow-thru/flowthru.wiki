@@ -11,11 +11,19 @@ Flowthru exists for users who want a low-cost alternative to manage their events
 There are many event management applications out there, but their features are locked behind a paywall or lack customization. We want to incorporate features that would typically be behind a paywall and an API that gives users the flexibility to suit their needs. Since Flowthru is open source, the community is able to contribute. This gives the opportunity for unique features and quicker development.
 
 ### Goals
+1. Create a platform that allows consumers to establish a destination for their communities to create & promote events
+2. Allow the integration for other platforms consumers may be using (e.g. Slack, Zoom, G Suite, etc)
+3. Strive for a well-rounded set of simple to use features
+
+### Non-Goals
+1. Implement features beyond the scope of events & organizations
+2. Directly compete with cloud-based event platforms
+
 # Definitions of Success
 | Outcome | Measure|
 |---------|--------|
 | Attraction of the application | Number of installations |
-| Use of the application | Span of application use |
+| Use of the application | Average amount of days the application is ran for |
 | Application is stable | Crashes and bugs |
 
 # What is shipping in v1
