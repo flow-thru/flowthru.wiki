@@ -10,7 +10,7 @@ Legend of annotations:
 
 
 # Roadmap
-This roadmap covers basic user, organization, & event functionalities.
+This roadmap covers basic user, community, & event functionalities.
 
 #### Management
 - :runner: Restructure documentation to allow flexibility
@@ -35,21 +35,16 @@ This roadmap covers basic user, organization, & event functionalities.
     - Token-based authentication system
     - UI to login or create account
 
-#### Organizations
-- Organization landing page
-    - Basic UI
-    - Populate page with backend services
-- Organization creation
-    - UI to create
-    - Register event creation
-
-#### Communities
+#### Community
 - Community landing page
     - Basic UI
     - Populate page with backend services
 - Community creation
     - UI to create
     - Register event creation
+- Group creation
+    - Basic UI
+    - Populate page with backend services
 
 #### Events
 - Event landing page
