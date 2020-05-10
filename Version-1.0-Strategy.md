@@ -16,7 +16,7 @@ There are many event management applications out there, but their features are l
 3. Strive for a well-rounded set of simple to use features
 
 ### Non-Goals
-1. Implement features beyond the scope of events & organizations
+1. Implement features beyond the scope of an event management system
 2. Directly compete with cloud-based event platforms
 
 # Definitions of Success
@@ -27,8 +27,8 @@ There are many event management applications out there, but their features are l
 | Application is stable | Crashes and bugs |
 
 # What is shipping in v1
-1. Creation and management of users, events, and organizations
-2. Ability to distribute event & organization information via notifications and alerts.
-1. Automated script to set up Flowthru client, API, and database on your Linux servers
+1. Creation and management of users, events, communities, and organizations
+2. Ability to distribute event, organization, & community information via notifications and alerts.
+1. Automated script to set up Flowthru client, API, and database on Linux servers
 2. Identity and Access Management System
-3. Global configuration settings to adjust layout of pages and user/organization capabilities
+3. Global configuration settings to adjust layout of pages and user/event/community/organization capabilities
