@@ -5,7 +5,7 @@ Flowthru is an open source application that aims to help organize events in a st
 ### Customer
 Flowthru exists for users who want a low-cost alternative to manage their events and/or a more customized experience. Example users may include:
 - A start up may not to invest in an expensive plan to manage their company's events.
-- A University that is paying for an event management service, but the service is lacking student traffic. It would be in their best interest to have IT host a customized version of Flowthru that is tailor-made for their student's interests/needs.
+- A University that is paying for an event management service, but the service is lacking student traffic. It would be in their best interest to host a customized version of Flowthru that is tailor-made for their student's interests/needs.
 
 ### Existing Solutions
 There are many event management applications out there, but their features are locked behind a paywall or lack customization. We want to incorporate features that would typically be behind a paywall and an API that gives users the flexibility to suit their needs. Since Flowthru is open source, the community is able to contribute. This gives the opportunity for unique features and quicker development.
