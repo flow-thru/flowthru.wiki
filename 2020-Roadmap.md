@@ -43,6 +43,14 @@ This roadmap covers basic user, organization, & event functionalities.
     - UI to create
     - Register event creation
 
+#### Communities
+- Community landing page
+    - Basic UI
+    - Populate page with backend services
+- Community creation
+    - UI to create
+    - Register event creation
+
 #### Events
 - Event landing page
     - Basic UI
