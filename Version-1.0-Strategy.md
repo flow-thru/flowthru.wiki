@@ -8,7 +8,7 @@ Flowthru exists for users who want a low-cost alternative to manage their events
 - A University that is paying for an event management service, but the service is lacking student traffic. It would be in their best interest to host a customized version of Flowthru that is tailor-made for their student's interests/needs.
 
 ### Existing Solutions
-There are many event management applications out there, but their features are locked behind a paywall or lack customization. We want to incorporate features that would typically be behind a paywall and an API that gives users the flexibility to suit their needs. Since Flowthru is open source, the community is able to contribute. This gives the opportunity for unique features and quicker development.
+There are many event management applications out there, but their features are locked behind a paywall or lack customization. We want to incorporate features that would typically be behind a paywall and an UI that gives users the flexibility to suit their needs. Since Flowthru is open source, the community is able to contribute. This gives the opportunity for a diverse range of people to propose and create unique features.
 
 ### Goals
 1. Create a platform that allows consumers to establish a destination for their communities to create & promote events
@@ -28,7 +28,7 @@ There are many event management applications out there, but their features are l
 
 # What is shipping in v1
 1. Creation and management of users, events, and communities
-2. Ability to distribute event & community information via notifications and alerts.
-1. Automated script to set up Flowthru client, API, and database on Linux servers
-2. Identity and Access Management System
-3. Global configuration settings to adjust layout of pages and user/event/community capabilities
+2. Customizable homepages for events and communities
+3. Ability to distribute event & community information via notifications and alerts.
+4. Automated script to set up Flowthru client, API, and database on Linux servers
+5. Identity and Access Management System for communities
