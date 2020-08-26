@@ -22,5 +22,5 @@ $ yarn start        # Run web application
 ```shell
 # All commands are ran at the root directory
 $ yarn install         # Install dependencies
-$ yarn start           # Run database and API
+$ yarn start -u        # Run database and user API
 ```
